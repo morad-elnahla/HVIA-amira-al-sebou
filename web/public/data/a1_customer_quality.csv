@@ -1,0 +1,4 @@
+﻿customer_type,customer_type_ar,customers_total,customers_with_invoices,orders,sales_net,sales_share_pct
+normal,عميل عادي,316,316,373,1000827.22,95.68
+test,عميل تجريبي,8,8,11,22870.00,2.19
+blank,اسم فاضي,11,11,12,22277.00,2.13

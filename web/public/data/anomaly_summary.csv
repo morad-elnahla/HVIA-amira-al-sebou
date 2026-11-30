@@ -1,0 +1,19 @@
+﻿alert_layer,alert_type,alert_type_ar,severity,severity_ar,alerts_count,total_value_egp,first_date,last_date,severity_order
+business_rule,cancelled_no_replacement,فاتورة ملغاة بدون بديلة,high,عالية,1,15000.00,2026-10-17,2026-10-17,1
+business_rule,large_order,أوردر كبير,high,عالية,4,113760.00,2026-10-09,2026-11-09,1
+business_rule,price_outlier,سعر بيع شاذ,high,عالية,2,770.00,2026-10-23,2026-10-29,1
+business_rule,treasury_outlier_amount,خزنة: مبلغ مليون,high,عالية,3,3000000.00,2026-10-15,2026-11-11,1
+business_rule,cancelled_no_replacement,فاتورة ملغاة بدون بديلة,medium,متوسطة,3,18065.00,2026-10-09,2026-10-15,2
+business_rule,cost_above_price,تكلفة أعلى من السعر,medium,متوسطة,4,565.00,2026-10-12,2026-11-09,2
+business_rule,customer_burst,عميل بفواتير كتيرة,medium,متوسطة,1,11653.00,2026-11-21,2026-11-21,2
+business_rule,large_order,أوردر كبير,medium,متوسطة,10,135375.00,2026-10-14,2026-11-21,2
+business_rule,price_outlier,سعر بيع شاذ,medium,متوسطة,6,122.00,2026-10-09,2026-11-14,2
+business_rule,treasury_negative_amount,خزنة: مبلغ سالب,medium,متوسطة,4,-1000.00,2026-10-14,2026-11-12,2
+statistical,demand_spike,قفزة طلب,medium,متوسطة,1,79205.00,2026-10-26,2026-10-26,2
+statistical,value_outlier,قيمة شاذة,medium,متوسطة,4,230475.00,2026-10-14,2026-11-09,2
+business_rule,cancelled_no_replacement,فاتورة ملغاة بدون بديلة,low,منخفضة,6,4420.00,2026-10-09,2026-11-20,3
+business_rule,cost_above_price,تكلفة أعلى من السعر,low,منخفضة,10,570.00,2026-10-11,2026-11-14,3
+business_rule,large_order,أوردر كبير,low,منخفضة,41,258803.00,2026-10-09,2026-11-21,3
+business_rule,price_outlier,سعر بيع شاذ,low,منخفضة,26,5916.00,2026-10-12,2026-11-20,3
+business_rule,treasury_zero_amount,خزنة: مبلغ صفر,low,منخفضة,7,0.00,2026-10-09,2026-11-21,3
+statistical,no_activity_day,يوم بدون أي حركة,low,منخفضة,7,0.00,2026-10-13,2026-11-15,3

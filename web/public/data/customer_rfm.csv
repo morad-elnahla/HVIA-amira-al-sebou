@@ -1,0 +1,328 @@
+﻿customer_id,customer_name,name_normalized,phone_is_valid,is_test_or_blank,customer_type,first_purchase_date,last_purchase_date,recency_days,frequency,purchase_days,monetary,avg_order_value,outstanding_amount,main_payment_method,is_repeat_buyer,returned_on_other_day,is_frequency_outlier,r_score,f_score,m_score,rfm_code,rfm_total,segment,segment_ar,at_risk_type
+2,ندي سمير,ندي سمير,false,false,normal,2026-10-09,2026-10-16,36,2,2,3420.00,1710.00,0.00,cash,true,true,false,1,2,3,123,6,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+3,محمود كريم,محمود كريم,false,false,normal,2026-10-09,2026-10-09,43,1,1,6225.00,6225.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+4,ندي شريف,ندي شريف,false,false,normal,2026-10-09,2026-10-09,43,1,1,6780.00,6780.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+5,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-09,2026-10-09,43,1,1,3500.00,3500.00,0.00,wallet,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+6,مريم خالد,مريم خالد,false,false,normal,2026-10-09,2026-10-09,43,1,1,23500.00,23500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+7,هنا محمود,هنا محمود,false,false,normal,2026-10-09,2026-10-10,42,3,2,5525.00,1841.67,0.00,cash,true,true,false,1,3,3,133,7,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+8,زياد احمد,زياد احمد,false,false,normal,2026-10-09,2026-10-09,43,1,1,450.00,450.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+9,داليا جمال,داليا جمال,false,false,normal,2026-10-09,2026-10-09,43,1,1,550.00,550.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+10,دعاء السيد,دعاء السيد,false,false,normal,2026-10-09,2026-10-09,43,1,1,5450.00,5450.00,0.00,wallet,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+11,ليلي عمر,ليلي عمر,false,false,normal,2026-10-09,2026-10-09,43,1,1,100.00,100.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+12,نور ياسر,نور ياسر,false,false,normal,2026-10-09,2026-10-09,43,1,1,500.00,500.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+13,اميره هاني,اميره هاني,false,false,normal,2026-10-10,2026-10-10,42,1,1,600.00,600.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+14,سلمي حسن,سلمي حسن,false,false,normal,2026-10-10,2026-10-10,42,1,1,870.00,870.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+15,بسمة يحيي,بسمه يحيي,false,false,normal,2026-10-10,2026-10-10,42,1,1,3500.00,3500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+16,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-10,2026-10-10,42,1,1,450.00,450.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+17,علي صلاح,علي صلاح,false,false,normal,2026-10-10,2026-10-10,42,1,1,200.00,200.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+18,ندي شريف,ندي شريف,false,false,normal,2026-10-10,2026-10-10,42,1,1,9000.00,9000.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+19,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-11,2026-10-11,41,1,1,25260.00,25260.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+20,مريم خالد,مريم خالد,false,false,normal,2026-10-11,2026-10-11,41,1,1,450.00,450.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+21,هنا محمود,هنا محمود,false,false,normal,2026-10-11,2026-10-11,41,1,1,6350.00,6350.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+22,زياد احمد,زياد احمد,false,false,normal,2026-10-11,2026-10-11,41,1,1,2400.00,2400.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+23,داليا جمال,داليا جمال,false,false,normal,2026-10-11,2026-10-11,41,1,1,430.00,430.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+25,ليلي عمر,ليلي عمر,false,false,normal,2026-10-11,2026-10-11,41,1,1,200.00,200.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+26,نور ياسر,نور ياسر,false,false,normal,2026-10-11,2026-10-14,38,2,2,3900.00,1950.00,0.00,cash,true,true,false,1,2,3,123,6,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+27,Mariam Khaled,mariam khaled,false,false,normal,2026-10-11,2026-10-11,41,1,1,1800.00,1800.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+28,رنا طارق,رنا طارق,false,false,normal,2026-10-11,2026-10-11,41,1,1,1000.00,1000.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+29,بسمة يحيي,بسمه يحيي,false,false,normal,2026-10-11,2026-10-11,41,1,1,1650.00,1650.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+30,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-12,2026-10-12,40,1,1,650.00,650.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+31,علي صلاح,علي صلاح,false,false,normal,2026-10-12,2026-10-12,40,1,1,3000.00,3000.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+32,هبة سيد,هبه سيد,false,false,normal,2026-10-12,2026-10-12,40,1,1,2755.00,2755.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+33,وليد حسين,وليد حسين,false,false,normal,2026-10-12,2026-10-12,40,1,1,2850.00,2850.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+34,سلمي حسن,سلمي حسن,false,false,normal,2026-10-14,2026-10-14,38,1,1,1480.00,1480.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+35,هنا محمود,هنا محمود,false,false,normal,2026-10-12,2026-10-12,40,1,1,620.00,620.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+36,زياد احمد,زياد احمد,false,false,normal,2026-10-12,2026-10-12,40,1,1,795.00,795.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+37,داليا جمال,داليا جمال,false,false,normal,2026-10-12,2026-10-12,40,1,1,1240.00,1240.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+38,دعاء السيد,دعاء السيد,false,false,normal,2026-10-12,2026-10-12,40,1,1,390.00,390.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+39,ليلي عمر,ليلي عمر,false,false,normal,2026-10-12,2026-10-12,40,1,1,250.00,250.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+40,ساره محمود,ساره محمود,false,false,normal,2026-10-12,2026-10-12,40,2,1,3740.00,1870.00,0.00,cash,true,false,false,1,2,3,123,6,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+41,اميرة هاني,اميره هاني,false,false,normal,2026-10-12,2026-10-12,40,1,1,2800.00,2800.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+42,رنا طارق,رنا طارق,false,false,normal,2026-10-12,2026-10-12,40,2,1,1140.00,570.00,0.00,cash,true,false,false,1,2,1,121,4,at_risk,معرّضون للفقد (At Risk / May Churn),repeat
+43,بسمة يحيي,بسمه يحيي,false,false,normal,2026-10-14,2026-10-14,38,1,1,10500.00,10500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+44,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-14,2026-10-14,38,1,1,3000.00,3000.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+45,علي صلاح,علي صلاح,false,false,normal,2026-10-14,2026-10-14,38,1,1,1500.00,1500.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+46,هبة سيد,هبه سيد,false,false,normal,2026-10-14,2026-10-14,38,2,1,3580.00,1790.00,0.00,cash,true,false,false,1,2,3,123,6,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+47,وليد حسين,وليد حسين,false,false,normal,2026-10-14,2026-10-14,38,1,1,19000.00,19000.00,9000.00,wallet,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+48,بدون اسم,,false,true,blank,2026-10-14,2026-10-14,38,1,1,450.00,450.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+49,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-10-14,2026-10-14,38,1,1,6500.00,6500.00,3500.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+50,يوسف سامي,يوسف سامي,false,false,normal,2026-10-14,2026-10-14,38,1,1,340.00,340.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+51,شروق وليد,شروق وليد,false,false,normal,2026-10-14,2026-10-14,38,1,1,1565.00,1565.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+52,دعاء السيد,دعاء السيد,false,false,normal,2026-10-14,2026-10-14,38,1,1,100.00,100.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+53,ليلي عمر,ليلي عمر,false,false,normal,2026-10-14,2026-10-14,38,1,1,780.00,780.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+54,نور ياسر,نور ياسر,false,false,normal,2026-10-14,2026-10-14,38,1,1,100.00,100.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+56,رنا طارق,رنا طارق,false,false,normal,2026-10-14,2026-10-14,38,1,1,5500.00,5500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+57,بسمة يحيي,بسمه يحيي,false,false,normal,2026-10-14,2026-10-14,38,1,1,850.00,850.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+61,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-14,2026-10-14,38,1,1,1140.00,1140.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+62,علي صلاح,علي صلاح,false,false,normal,2026-10-14,2026-10-14,38,1,1,1030.00,1030.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+63,Heba Sayed,heba sayed,false,false,normal,2026-10-14,2026-10-14,38,1,1,1150.00,1150.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+64,وليد حسين,وليد حسين,false,false,normal,2026-10-14,2026-10-28,24,2,2,1700.00,850.00,0.00,cash,true,true,false,1,2,2,122,5,at_risk,معرّضون للفقد (At Risk / May Churn),repeat
+65,سلمي حسن,سلمي حسن,false,false,normal,2026-10-14,2026-10-14,38,1,1,5250.00,5250.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+67,يوسف سامي,يوسف سامي,false,false,normal,2026-10-14,2026-10-14,38,2,1,860.00,430.00,0.00,instapay,true,false,false,1,2,1,121,4,at_risk,معرّضون للفقد (At Risk / May Churn),repeat
+68,شروق وليد,شروق وليد,false,false,normal,2026-10-14,2026-10-14,38,1,1,3620.00,3620.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+69,نورا علي,نورا علي,false,false,normal,2026-10-15,2026-10-15,37,1,1,1225.00,1225.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+70,سارة محمود,ساره محمود,false,false,normal,2026-10-15,2026-10-15,37,1,1,600.00,600.00,0.00,instapay,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+71,ملك رامي,ملك رامي,false,false,normal,2026-10-15,2026-10-15,37,1,1,850.00,850.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+72,اميره هاني,اميره هاني,false,false,normal,2026-10-15,2026-10-15,37,1,1,150.00,150.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+73,رنا طارق,رنا طارق,false,false,normal,2026-10-15,2026-10-15,37,1,1,1650.00,1650.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+74,بسمة يحيي,بسمه يحيي,false,false,normal,2026-10-15,2026-10-15,37,1,1,730.00,730.00,0.00,wallet,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+75,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-15,2026-10-15,37,1,1,650.00,650.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+76,علي صلاح,علي صلاح,false,false,normal,2026-10-15,2026-10-15,37,1,1,110.00,110.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+78,وليد حسين,وليد حسين,false,false,normal,2026-10-15,2026-10-15,37,1,1,2640.00,2640.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+79,سلمي حسن,سلمي حسن,false,false,normal,2026-10-16,2026-10-16,36,1,1,250.00,250.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+80,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-10-16,2026-10-16,36,1,1,5350.00,5350.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+81,يوسف سامي,يوسف سامي,false,false,normal,2026-10-16,2026-10-16,36,1,1,150.00,150.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+82,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-16,2026-10-16,36,1,1,1800.00,1800.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+83,شهد محمود,شهد محمود,false,false,normal,2026-10-16,2026-10-16,36,1,1,3000.00,3000.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+84,ساره محمود,ساره محمود,false,false,normal,2026-10-16,2026-10-16,36,1,1,65.00,65.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+85,ملك رامي,ملك رامي,false,false,normal,2026-10-16,2026-10-16,36,1,1,4900.00,4900.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+86,كريم جمال,كريم جمال,false,false,normal,2026-10-16,2026-10-17,35,2,2,4600.00,2300.00,0.00,instapay,true,true,false,1,2,3,123,6,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+87,ياسمين عامر,ياسمين عامر,false,false,normal,2026-10-16,2026-10-16,36,2,1,7400.00,3700.00,0.00,cash,true,false,false,1,2,3,123,6,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+88,فرح عادل,فرح عادل,false,false,normal,2026-10-16,2026-10-16,36,1,1,350.00,350.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+89,فاطمة شريف,فاطمه شريف,false,false,normal,2026-10-16,2026-10-16,36,1,1,4550.00,4550.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+90,علي صلاح,علي صلاح,false,false,normal,2026-10-17,2026-10-17,35,1,1,2275.00,2275.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+91,هبة سيد,هبه سيد,false,false,normal,2026-10-17,2026-10-17,35,1,1,2800.00,2800.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+92,وليد حسين,وليد حسين,false,false,normal,2026-10-17,2026-10-17,35,1,1,270.00,270.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+93,بدون اسم,,false,true,blank,2026-10-17,2026-10-17,35,1,1,317.00,317.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+94,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-10-17,2026-10-17,35,1,1,1010.00,1010.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+95,ندي سمير,ندي سمير,false,false,normal,2026-10-17,2026-10-17,35,1,1,7000.00,7000.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+96,شروق وليد,شروق وليد,false,false,normal,2026-10-17,2026-10-17,35,1,1,4080.00,4080.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+97,شهد محمود,شهد محمود,false,false,normal,2026-10-17,2026-10-17,35,1,1,2865.00,2865.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+98,بدون اسم,,false,true,blank,2026-10-17,2026-10-17,35,1,1,1650.00,1650.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+99,ملك رامي,ملك رامي,false,false,normal,2026-10-26,2026-10-26,26,1,1,40000.00,40000.00,10000.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+100,كريم جمال,كريم جمال,false,false,normal,2026-10-17,2026-10-17,35,1,1,3775.00,3775.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+101,ياسمين عامر,ياسمين عامر,false,false,normal,2026-10-17,2026-10-17,35,1,1,65.00,65.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+102,فرح عادل,فرح عادل,false,false,normal,2026-10-26,2026-10-26,26,1,1,19150.00,19150.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+103,نورا علي,نورا علي,false,false,normal,2026-10-19,2026-10-19,33,1,1,15000.00,15000.00,10000.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+104,عمر حسن,عمر حسن,false,false,normal,2026-10-19,2026-10-19,33,1,1,865.00,865.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+105,امل محمد,امل محمد,false,false,normal,2026-10-19,2026-10-19,33,1,1,190.00,190.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+106,وليد حسين,وليد حسين,false,false,normal,2026-10-19,2026-10-19,33,1,1,360.00,360.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+107,سلمي حسن,سلمي حسن,false,false,normal,2026-10-19,2026-10-19,33,1,1,2550.00,2550.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+108,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-10-19,2026-10-19,33,1,1,144.00,144.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+109,يوسف سامي,يوسف سامي,false,false,normal,2026-10-19,2026-10-19,33,1,1,1250.00,1250.00,500.00,wallet,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+110,شروق وليد,شروق وليد,false,false,normal,2026-10-19,2026-10-19,33,1,1,2345.00,2345.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+111,شهد محمود,شهد محمود,false,false,normal,2026-10-20,2026-10-20,32,1,1,3800.00,3800.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+112,سارة محمود,ساره محمود,false,false,normal,2026-10-20,2026-10-20,32,1,1,2400.00,2400.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+113,ملك رامي,ملك رامي,false,false,normal,2026-10-20,2026-10-20,32,1,1,2585.00,2585.00,0.00,wallet,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+114,كريم جمال,كريم جمال,false,false,normal,2026-10-20,2026-10-20,32,1,1,480.00,480.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+115,ياسمين عامر,ياسمين عامر,false,false,normal,2026-10-20,2026-10-20,32,1,1,2400.00,2400.00,0.00,instapay,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+116,فرح عادل,فرح عادل,false,false,normal,2026-10-20,2026-10-20,32,1,1,800.00,800.00,0.00,wallet,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+117,نورا علي,نورا علي,false,false,normal,2026-10-20,2026-10-20,32,1,1,325.00,325.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+118,عمر حسن,عمر حسن,false,false,normal,2026-10-20,2026-10-20,32,1,1,200.00,200.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+119,امل محمد,امل محمد,false,false,normal,2026-10-20,2026-10-20,32,1,1,5600.00,5600.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+120,هاني عبد الله,هاني عبد الله,false,false,normal,2026-10-20,2026-10-20,32,1,1,750.00,750.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+121,هنا محمود,هنا محمود,false,false,normal,2026-10-20,2026-10-20,32,1,1,1200.00,1200.00,0.00,wallet,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+122,ندي سمير,ندي سمير,false,false,normal,2026-10-20,2026-10-20,32,1,1,4500.00,4500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+123,يوسف سامي,يوسف سامي,false,false,normal,2026-10-20,2026-10-20,32,1,1,850.00,850.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+124,شروق وليد,شروق وليد,false,false,normal,2026-10-20,2026-10-20,32,1,1,400.00,400.00,0.00,instapay,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+125,شهد محمود,شهد محمود,false,false,normal,2026-10-20,2026-10-20,32,1,1,250.00,250.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+126,سارة محمود,ساره محمود,false,false,normal,2026-10-20,2026-10-20,32,1,1,890.00,890.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+127,ملك رامي,ملك رامي,false,false,normal,2026-10-21,2026-10-21,31,1,1,3000.00,3000.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+128,كريم جمال,كريم جمال,false,false,normal,2026-10-21,2026-10-21,31,1,1,475.00,475.00,0.00,instapay,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+129,ياسمين عامر,ياسمين عامر,false,false,normal,2026-10-21,2026-10-21,31,1,1,2110.00,2110.00,860.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+130,فرح عادل,فرح عادل,false,false,normal,2026-10-21,2026-10-21,31,1,1,1300.00,1300.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+131,نورا علي,نورا علي,false,false,normal,2026-10-21,2026-10-21,31,1,1,5400.00,5400.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+132,عمر حسن,عمر حسن,false,false,normal,2026-10-21,2026-10-21,31,1,1,1500.00,1500.00,0.00,wallet,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+133,امل محمد,امل محمد,false,false,normal,2026-10-21,2026-10-21,31,1,1,4180.00,4180.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+134,ملك رامي,ملك رامي,false,false,normal,2026-10-21,2026-10-21,31,1,1,540.00,540.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+135,عميل تجريبي,عميل تجريبي,false,true,test,2026-10-22,2026-10-22,30,1,1,7750.00,7750.00,5750.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+136,ندي سمير,ندي سمير,false,false,normal,2026-10-22,2026-10-22,30,1,1,3800.00,3800.00,0.00,wallet,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+137,محمود كريم,محمود كريم,false,false,normal,2026-10-22,2026-10-22,30,1,1,800.00,800.00,0.00,instapay,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+138,ندي شريف,ندي شريف,false,false,normal,2026-10-22,2026-10-22,30,1,1,2420.00,2420.00,0.00,instapay,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+139,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-22,2026-10-22,30,1,1,120.00,120.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+140,ساره محمود,ساره محمود,false,false,normal,2026-10-22,2026-10-22,30,1,1,1250.00,1250.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+141,ملك رامي,ملك رامي,false,false,normal,2026-10-22,2026-10-22,30,1,1,450.00,450.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+143,ياسمين عامر,ياسمين عامر,false,false,normal,2026-10-23,2026-10-23,29,1,1,3890.00,3890.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+144,فرح عادل,فرح عادل,false,false,normal,2026-10-23,2026-10-23,29,1,1,5375.00,5375.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+145,بدون اسم,,false,true,blank,2026-10-23,2026-10-23,29,1,1,2500.00,2500.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+146,عمر حسن,عمر حسن,false,false,normal,2026-10-23,2026-10-23,29,1,1,2465.00,2465.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+147,نور ياسر,نور ياسر,false,false,normal,2026-10-23,2026-10-23,29,1,1,2030.00,2030.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+148,هاني عبد الله,هاني عبد الله,false,false,normal,2026-10-23,2026-10-23,29,1,1,6200.00,6200.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+149,عميل تجريبي,عميل تجريبي,false,true,test,2026-10-24,2026-10-24,28,1,1,3500.00,3500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+150,ندي سمير,ندي سمير,false,false,normal,2026-10-24,2026-10-24,28,1,1,4650.00,4650.00,0.00,wallet,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+151,محمود كريم,محمود كريم,false,false,normal,2026-10-24,2026-10-24,28,1,1,1700.00,1700.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+152,ندي شريف,ندي شريف,false,false,normal,2026-10-24,2026-10-24,28,1,1,5500.00,5500.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+153,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-24,2026-10-24,28,1,1,500.00,500.00,0.00,wallet,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+154,مريم خالد,مريم خالد,false,false,normal,2026-10-24,2026-10-24,28,1,1,2000.00,2000.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+155,هنا محمود,هنا محمود,false,false,normal,2026-10-24,2026-10-24,28,1,1,3375.00,3375.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+156,زياد احمد,زياد احمد,false,false,normal,2026-10-24,2026-10-24,28,1,1,2725.00,2725.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+157,ياسمين عامر,ياسمين عامر,false,false,normal,2026-10-24,2026-10-24,28,1,1,8300.00,8300.00,6000.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+158,فرح عادل,فرح عادل,false,false,normal,2026-10-26,2026-10-26,26,1,1,1250.00,1250.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+159,نورا علي,نورا علي,false,false,normal,2026-10-26,2026-10-26,26,1,1,1500.00,1500.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+160,OMAR HASSAN,omar hassan,false,false,normal,2026-10-26,2026-10-26,26,1,1,300.00,300.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+161,امل محمد,امل محمد,false,false,normal,2026-10-26,2026-10-26,26,1,1,675.00,675.00,175.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+162,هاني عبد الله,هاني عبد الله,false,false,normal,2026-10-26,2026-10-26,26,1,1,2450.00,2450.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+163,عميل تجريبي,عميل تجريبي,false,true,test,2026-10-26,2026-10-26,26,1,1,750.00,750.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+164,ندي سمير,ندي سمير,false,false,normal,2026-10-26,2026-10-26,26,1,1,1130.00,1130.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+165,محمود كريم,محمود كريم,false,false,normal,2026-10-26,2026-10-26,26,1,1,2100.00,2100.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+166,ندي شريف,ندي شريف,false,false,normal,2026-10-26,2026-10-26,26,1,1,1500.00,1500.00,1000.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+167,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-26,2026-10-26,26,1,1,800.00,800.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+168,مريم خالد,مريم خالد,false,false,normal,2026-10-26,2026-10-26,26,1,1,400.00,400.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+169,هنا محمود,هنا محمود,false,false,normal,2026-10-26,2026-10-26,26,1,1,7200.00,7200.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+170,زياد احمد,زياد احمد,false,false,normal,2026-10-28,2026-10-28,24,1,1,12675.00,12675.00,2275.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+171,داليا جمال,داليا جمال,false,false,normal,2026-10-28,2026-10-28,24,1,1,2000.00,2000.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+172,دعاء السيد,دعاء السيد,false,false,normal,2026-10-28,2026-10-28,24,1,1,12050.00,12050.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+173,علي صلاح,علي صلاح,false,false,normal,2026-10-28,2026-10-28,24,1,1,900.00,900.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+174,عمر حسن,عمر حسن,false,false,normal,2026-10-28,2026-10-28,24,1,1,2100.00,2100.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+175,امل محمد,امل محمد,false,false,normal,2026-10-28,2026-10-28,24,1,1,5000.00,5000.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+176,هاني عبد الله,هاني عبد الله,false,false,normal,2026-10-28,2026-10-28,24,1,1,2050.00,2050.00,0.00,instapay,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+177,عميل تجريبي,عميل تجريبي,false,true,test,2026-10-28,2026-10-28,24,1,1,2700.00,2700.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+178,ندي سمير,ندي سمير,false,false,normal,2026-10-28,2026-10-28,24,1,1,12500.00,12500.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+179,محمود كريم,محمود كريم,false,false,normal,2026-10-28,2026-10-28,24,1,1,50.00,50.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+180,ندي شريف,ندي شريف,false,false,normal,2026-10-28,2026-11-09,12,2,2,11860.00,5930.00,1460.00,instapay,true,true,false,2,2,3,223,7,champions,عملاء مميزون (High Value / Champions),
+181,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-28,2026-10-28,24,1,1,1350.00,1350.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+182,بدون اسم,,false,true,blank,2026-10-28,2026-10-28,24,1,1,6000.00,6000.00,0.00,instapay,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+183,هنا محمود,هنا محمود,false,false,normal,2026-10-28,2026-10-28,24,2,1,500.00,250.00,0.00,cash,true,false,false,1,2,1,121,4,at_risk,معرّضون للفقد (At Risk / May Churn),repeat
+184,زياد احمد,زياد احمد,false,false,normal,2026-10-28,2026-10-28,24,1,1,640.00,640.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+185,داليا جمال,داليا جمال,false,false,normal,2026-10-28,2026-10-28,24,1,1,550.00,550.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+186,محمود كريم,محمود كريم,false,false,normal,2026-10-28,2026-11-02,19,2,2,680.00,340.00,0.00,instapay,true,true,false,2,2,1,221,5,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+187,ليلي عمر,ليلي عمر,false,false,normal,2026-10-28,2026-10-28,24,1,1,2900.00,2900.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+188,نور ياسر,نور ياسر,false,false,normal,2026-10-28,2026-10-28,24,1,1,1060.00,1060.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+189,اميرة هاني,اميره هاني,false,false,normal,2026-10-29,2026-10-29,23,1,1,3000.00,3000.00,1500.00,instapay,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+190,رنا طارق,رنا طارق,false,false,normal,2026-10-29,2026-10-29,23,1,1,750.00,750.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+191,عميل تجريبي,عميل تجريبي,false,true,test,2026-10-29,2026-10-31,21,4,3,4015.00,1003.75,675.00,cash,true,true,false,2,3,3,233,8,champions,عملاء مميزون (High Value / Champions),
+192,بدون اسم,,false,true,blank,2026-10-29,2026-10-29,23,1,1,3400.00,3400.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+193,محمود كريم,محمود كريم,false,false,normal,2026-10-30,2026-10-30,22,1,1,2100.00,2100.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+194,ندي شريف,ندي شريف,false,false,normal,2026-10-30,2026-10-30,22,1,1,2770.00,2770.00,0.00,cash,false,false,false,1,1,2,112,4,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+195,رانيا حمدي,رانيا حمدي,false,false,normal,2026-10-30,2026-10-30,22,1,1,440.00,440.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+196,مريم خالد,مريم خالد,false,false,normal,2026-10-30,2026-10-30,22,1,1,3740.00,3740.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+197,هنا محمود,هنا محمود,false,false,normal,2026-10-30,2026-10-30,22,1,1,4570.00,4570.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+198,زياد احمد,زياد احمد,false,false,normal,2026-10-30,2026-10-30,22,1,1,1000.00,1000.00,0.00,cash,false,false,false,1,1,1,111,3,at_risk,معرّضون للفقد (At Risk / May Churn),one_time
+199,يوسف سامي,يوسف سامي,false,false,normal,2026-10-30,2026-10-30,22,1,1,4500.00,4500.00,0.00,cash,false,false,false,1,1,3,113,5,at_risk,معرّضون للفقد (At Risk / May Churn),high_value
+200,دعاء السيد,دعاء السيد,false,false,normal,2026-10-31,2026-10-31,21,1,1,3650.00,3650.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+201,ليلي عمر,ليلي عمر,false,false,normal,2026-10-31,2026-10-31,21,1,1,550.00,550.00,0.00,instapay,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+202,نور ياسر,نور ياسر,false,false,normal,2026-10-31,2026-10-31,21,1,1,2730.00,2730.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+203,اميره هاني,اميره هاني,false,false,normal,2026-10-31,2026-10-31,21,1,1,6000.00,6000.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+204,رنا طارق,رنا طارق,false,false,normal,2026-11-02,2026-11-02,19,1,1,700.00,700.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+205,بسمة يحيي,بسمه يحيي,false,false,normal,2026-11-02,2026-11-02,19,1,1,3705.00,3705.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+206,فاطمه شريف,فاطمه شريف,false,false,normal,2026-11-02,2026-11-03,18,2,2,1310.00,655.00,0.00,cash,true,true,false,2,2,2,222,6,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+207,علي صلاح,علي صلاح,false,false,normal,2026-11-02,2026-11-05,16,2,2,2230.00,1115.00,0.00,cash,true,true,false,2,2,2,222,6,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+208,ندي شريف,ندي شريف,false,false,normal,2026-11-02,2026-11-02,19,1,1,4480.00,4480.00,250.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+209,مريم خالد,مريم خالد,false,false,normal,2026-11-02,2026-11-02,19,1,1,3100.00,3100.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+210,رانيا حمدي,رانيا حمدي,false,false,normal,2026-11-02,2026-11-02,19,1,1,515.00,515.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+212,ليلي عمر,ليلي عمر,false,false,normal,2026-11-02,2026-11-02,19,1,1,3355.00,3355.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+213,فاطمة شريف,فاطمه شريف,false,false,normal,2026-11-02,2026-11-03,18,2,2,1630.00,815.00,0.00,cash,true,true,false,2,2,2,222,6,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+214,هنا محمود,هنا محمود,false,false,normal,2026-11-02,2026-11-02,19,1,1,280.00,280.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+215,علي صلاح,علي صلاح,false,false,normal,2026-11-02,2026-11-02,19,1,1,1900.00,1900.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+216,هبة سيد,هبه سيد,false,false,normal,2026-11-02,2026-11-02,19,1,1,2200.00,2200.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+217,كريم جمال,كريم جمال,false,false,normal,2026-11-02,2026-11-02,19,1,1,2560.00,2560.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+218,اميرة هاني,اميره هاني,false,false,normal,2026-11-02,2026-11-02,19,1,1,3495.00,3495.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+219,زياد احمد,زياد احمد,false,false,normal,2026-11-02,2026-11-02,19,1,1,2000.00,2000.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+220,نور ياسر,نور ياسر,false,false,normal,2026-11-02,2026-11-05,16,5,4,2640.00,528.00,0.00,cash,true,true,false,2,3,2,232,7,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+221,بسمة يحيي,بسمه يحيي,false,false,normal,2026-11-03,2026-11-03,18,1,1,1189.50,1189.50,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+222,زياد احمد,زياد احمد,false,false,normal,2026-11-03,2026-11-03,18,1,1,2725.00,2725.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+223,داليا جمال,داليا جمال,false,false,normal,2026-11-03,2026-11-03,18,1,1,5400.00,5400.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+224,وليد حسين,وليد حسين,false,false,normal,2026-11-03,2026-11-03,18,1,1,2100.00,2100.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+225,فاطمة شريف,فاطمه شريف,false,false,normal,2026-11-04,2026-11-04,17,1,1,2900.00,2900.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+226,اميره هاني,اميره هاني,false,false,normal,2026-11-04,2026-11-04,17,1,1,4550.00,4550.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+227,رنا طارق,رنا طارق,false,false,normal,2026-11-05,2026-11-05,16,1,1,2700.00,2700.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+228,سلمي حسن,سلمي حسن,false,false,normal,2026-11-05,2026-11-05,16,1,1,4000.00,4000.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+229,دعاء السيد,دعاء السيد,false,false,normal,2026-11-05,2026-11-05,16,1,1,785.00,785.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+230,علي صلاح,علي صلاح,false,false,normal,2026-11-05,2026-11-05,16,1,1,1970.00,1970.00,970.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+231,داليا جمال,داليا جمال,false,false,normal,2026-11-05,2026-11-05,16,1,1,1290.00,1290.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+232,دعاء السيد,دعاء السيد,false,false,normal,2026-11-05,2026-11-07,14,4,3,7370.00,1842.50,2000.00,cash,true,true,false,2,3,3,233,8,champions,عملاء مميزون (High Value / Champions),
+233,ليلي عمر,ليلي عمر,false,false,normal,2026-11-05,2026-11-05,16,1,1,100.00,100.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+234,نور ياسر,نور ياسر,false,false,normal,2026-11-06,2026-11-06,15,1,1,360.00,360.00,60.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+235,Heba Sayed,heba sayed,false,false,normal,2026-11-06,2026-11-06,15,1,1,4500.00,4500.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+236,رنا طارق,رنا طارق,false,false,normal,2026-11-06,2026-11-06,15,1,1,2250.00,2250.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+237,بسمة يحيي,بسمه يحيي,false,false,normal,2026-11-06,2026-11-06,15,1,1,1950.00,1950.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+238,وليد حسين,وليد حسين,false,false,normal,2026-11-06,2026-11-06,15,1,1,5010.00,5010.00,2410.00,instapay,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+239,اميرة هاني,اميره هاني,false,false,normal,2026-11-06,2026-11-08,13,2,2,3800.00,1900.00,0.00,cash,true,true,false,2,2,3,223,7,champions,عملاء مميزون (High Value / Champions),
+240,بدون اسم,,false,true,blank,2026-11-06,2026-11-09,12,3,3,2245.00,748.33,1000.00,cash,true,true,false,2,3,2,232,7,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+241,يوسف سامي,يوسف سامي,false,false,normal,2026-11-06,2026-11-07,14,2,2,1800.00,900.00,0.00,cash,true,true,false,2,2,2,222,6,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+242,شروق وليد,شروق وليد,false,false,normal,2026-11-06,2026-11-06,15,1,1,2440.00,2440.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+243,دعاء السيد,دعاء السيد,false,false,normal,2026-11-06,2026-11-06,15,1,1,6150.00,6150.00,0.00,instapay,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+244,ليلي عمر,ليلي عمر,false,false,normal,2026-11-07,2026-11-07,14,1,1,3150.00,3150.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+245,نور ياسر,نور ياسر,false,false,normal,2026-11-07,2026-11-07,14,3,1,875.00,291.67,0.00,cash,true,false,false,2,3,1,231,6,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+246,اميرة هاني,اميره هاني,false,false,normal,2026-11-07,2026-11-11,10,4,3,5890.00,1472.50,0.00,cash,true,true,false,2,3,3,233,8,champions,عملاء مميزون (High Value / Champions),
+247,رنا طارق,رنا طارق,false,false,normal,2026-11-07,2026-11-07,14,1,1,7500.00,7500.00,6500.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+248,بسمة يحيي,بسمه يحيي,false,false,normal,2026-11-07,2026-11-07,14,1,1,5535.00,5535.00,35.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+249,فاطمه شريف,فاطمه شريف,false,false,normal,2026-11-07,2026-11-07,14,1,1,1400.00,1400.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+251,هبه سيد,هبه سيد,false,false,normal,2026-11-07,2026-11-07,14,1,1,1925.00,1925.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+252,امل محمد,امل محمد,false,false,normal,2026-11-08,2026-11-08,13,1,1,720.72,720.72,0.72,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+253,سلمي حسن,سلمي حسن,false,false,normal,2026-11-08,2026-11-08,13,1,1,2400.00,2400.00,2000.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+254,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-11-08,2026-11-08,13,1,1,2280.00,2280.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+255,يوسف سامي,يوسف سامي,false,false,normal,2026-11-08,2026-11-11,10,2,2,2810.00,1405.00,0.00,instapay,true,true,false,2,2,2,222,6,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+266,شروق وليد,شروق وليد,false,false,normal,2026-11-08,2026-11-08,13,1,1,986.00,986.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+267,شهد محمود,شهد محمود,false,false,normal,2026-11-08,2026-11-08,13,1,1,2900.00,2900.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+268,سارة محمود,ساره محمود,false,false,normal,2026-11-08,2026-11-08,13,1,1,3400.00,3400.00,2900.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+269,ملك رامي,ملك رامي,false,false,normal,2026-11-08,2026-11-08,13,1,1,7000.00,7000.00,5000.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+270,اميره هاني,اميره هاني,false,false,normal,2026-11-09,2026-11-09,12,1,1,3000.00,3000.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+271,رنا طارق,رنا طارق,false,false,normal,2026-11-09,2026-11-09,12,2,1,8660.00,4330.00,0.00,instapay,true,false,false,2,2,3,223,7,champions,عملاء مميزون (High Value / Champions),
+272,بسمة يحيي,بسمه يحيي,false,false,normal,2026-11-09,2026-11-09,12,1,1,2285.00,2285.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+273,فاطمة شريف,فاطمه شريف,false,false,normal,2026-11-09,2026-11-09,12,1,1,450.00,450.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+274,علي صلاح,علي صلاح,false,false,normal,2026-11-09,2026-11-11,10,2,2,720.00,360.00,0.00,cash,true,true,false,2,2,1,221,5,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+275,هبة سيد,هبه سيد,false,false,normal,2026-11-09,2026-11-09,12,1,1,2555.00,2555.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+276,وليد حسين,وليد حسين,false,false,normal,2026-11-09,2026-11-09,12,1,1,1800.00,1800.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+277,سلمي حسن,سلمي حسن,false,false,normal,2026-11-09,2026-11-09,12,1,1,3950.00,3950.00,0.00,instapay,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+278,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-11-09,2026-11-09,12,1,1,4000.00,4000.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+279,يوسف سامي,يوسف سامي,false,false,normal,2026-11-09,2026-11-09,12,1,1,2250.00,2250.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+280,شروق وليد,شروق وليد,false,false,normal,2026-11-09,2026-11-16,5,2,2,4650.00,2325.00,750.00,cash,true,true,false,3,2,3,323,8,champions,عملاء مميزون (High Value / Champions),
+281,شهد محمود,شهد محمود,false,false,normal,2026-11-09,2026-11-09,12,1,1,12600.00,12600.00,600.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+282,بدون اسم,,false,true,blank,2026-11-09,2026-11-09,12,1,1,4435.00,4435.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+283,ملك رامي,ملك رامي,false,false,normal,2026-11-09,2026-11-09,12,1,1,25000.00,25000.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+284,كريم جمال,كريم جمال,false,false,normal,2026-11-11,2026-11-21,0,28,10,11653.00,416.18,0.00,cash,true,true,true,3,3,3,333,9,champions,عملاء مميزون (High Value / Champions),
+285,ياسمين عامر,ياسمين عامر,false,false,normal,2026-11-11,2026-11-11,10,2,1,1030.00,515.00,0.00,cash,true,false,false,2,2,1,221,5,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),
+286,فرح عادل,فرح عادل,false,false,normal,2026-11-11,2026-11-11,10,1,1,3750.00,3750.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+287,فاطمة شريف,فاطمه شريف,false,false,normal,2026-11-11,2026-11-11,10,1,1,8150.00,8150.00,0.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+288,ندي شريف,ندي شريف,false,false,normal,2026-11-11,2026-11-11,10,1,1,2180.00,2180.00,1180.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+289,هبة سيد,هبه سيد,false,false,normal,2026-11-11,2026-11-11,10,1,1,2700.00,2700.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+290,وليد حسين,وليد حسين,false,false,normal,2026-11-11,2026-11-11,10,1,1,4340.00,4340.00,3000.00,cash,false,false,false,2,1,3,213,6,champions,عملاء مميزون (High Value / Champions),
+291,سلمي حسن,سلمي حسن,false,false,normal,2026-11-11,2026-11-11,10,1,1,300.00,300.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+292,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-11-11,2026-11-11,10,1,1,2300.00,2300.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+293,يوسف سامي,يوسف سامي,false,false,normal,2026-11-11,2026-11-11,10,1,1,2050.00,2050.00,0.00,cash,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+294,شروق وليد,شروق وليد,false,false,normal,2026-11-11,2026-11-11,10,1,1,775.00,775.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+295,شهد محمود,شهد محمود,false,false,normal,2026-11-12,2026-11-12,9,1,1,100.00,100.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+296,Sara Mahmoud,sara mahmoud,false,false,normal,2026-11-13,2026-11-13,8,1,1,2000.00,2000.00,0.00,instapay,false,false,false,2,1,2,212,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+297,بدون اسم,,false,true,blank,2026-11-13,2026-11-13,8,1,1,650.00,650.00,0.00,instapay,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+298,كريم جمال,كريم جمال,false,false,normal,2026-11-13,2026-11-13,8,1,1,280.00,280.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+299,ياسمين عامر,ياسمين عامر,false,false,normal,2026-11-13,2026-11-13,8,1,1,315.00,315.00,0.00,cash,false,false,false,2,1,1,211,4,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+300,فرح عادل,فرح عادل,false,false,normal,2026-11-14,2026-11-14,7,1,1,5000.00,5000.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+301,شروق وليد,شروق وليد,false,false,normal,2026-11-14,2026-11-14,7,1,1,5300.00,5300.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+302,عمر حسن,عمر حسن,false,false,normal,2026-11-14,2026-11-14,7,1,1,2250.00,2250.00,0.00,instapay,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+303,امل محمد,امل محمد,false,false,normal,2026-11-14,2026-11-14,7,1,1,6990.00,6990.00,0.00,instapay,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+304,وليد حسين,وليد حسين,false,false,normal,2026-11-14,2026-11-14,7,1,1,1900.00,1900.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+305,سلمي حسن,سلمي حسن,false,false,normal,2026-11-14,2026-11-14,7,1,1,3100.00,3100.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+306,ندي ابراهيم,ندي ابراهيم,false,false,normal,2026-11-14,2026-11-14,7,1,1,3885.00,3885.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+307,يوسف سامي,يوسف سامي,false,false,normal,2026-11-16,2026-11-16,5,1,1,3900.00,3900.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+308,شروق وليد,شروق وليد,false,false,normal,2026-11-16,2026-11-16,5,1,1,5250.00,5250.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+309,شهد محمود,شهد محمود,false,false,normal,2026-11-16,2026-11-16,5,1,1,1050.00,1050.00,0.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+310,سارة محمود,ساره محمود,false,false,normal,2026-11-16,2026-11-16,5,1,1,4250.00,4250.00,3250.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+311,ملك رامي,ملك رامي,false,false,normal,2026-11-16,2026-11-16,5,1,1,4000.00,4000.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+312,كريم جمال,كريم جمال,false,false,normal,2026-11-16,2026-11-16,5,1,1,2200.00,2200.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+313,ياسمين عامر,ياسمين عامر,false,false,normal,2026-11-16,2026-11-16,5,1,1,2350.00,2350.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+314,داليا جمال,داليا جمال,false,false,normal,2026-11-16,2026-11-16,5,1,1,1650.00,1650.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+315,نورا علي,نورا علي,false,false,normal,2026-11-16,2026-11-16,5,1,1,5800.00,5800.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+316,OMAR HASSAN,omar hassan,false,false,normal,2026-11-16,2026-11-17,4,2,2,9400.00,4700.00,0.00,cash,true,true,false,3,2,3,323,8,champions,عملاء مميزون (High Value / Champions),
+317,امل محمد,امل محمد,false,false,normal,2026-11-17,2026-11-17,4,1,1,4550.00,4550.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+318,هاني عبد الله,هاني عبد الله,false,false,normal,2026-11-17,2026-11-17,4,1,1,850.00,850.00,850.00,,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+319,عميل تجريبي,عميل تجريبي,false,true,test,2026-11-17,2026-11-17,4,1,1,2000.00,2000.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+320,ندي سمير,ندي سمير,false,false,normal,2026-11-17,2026-11-17,4,1,1,5490.00,5490.00,3490.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+321,يوسف سامي,يوسف سامي,false,false,normal,2026-11-18,2026-11-18,3,1,1,205.00,205.00,0.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+322,شروق وليد,شروق وليد,false,false,normal,2026-11-18,2026-11-18,3,1,1,1500.00,1500.00,0.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+323,شهد محمود,شهد محمود,false,false,normal,2026-11-18,2026-11-18,3,1,1,2630.00,2630.00,650.00,instapay,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+324,ساره محمود,ساره محمود,false,false,normal,2026-11-18,2026-11-18,3,1,1,2750.00,2750.00,0.00,instapay,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+325,ملك رامي,ملك رامي,false,false,normal,2026-11-18,2026-11-18,3,1,1,600.00,600.00,0.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+326,كريم جمال,كريم جمال,false,false,normal,2026-11-18,2026-11-18,3,1,1,3360.00,3360.00,2360.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+327,ياسمين عامر,ياسمين عامر,false,false,normal,2026-11-18,2026-11-18,3,1,1,3150.00,3150.00,1500.00,instapay,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+328,فرح عادل,فرح عادل,false,false,normal,2026-11-19,2026-11-19,2,1,1,2920.00,2920.00,1420.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+329,نورا علي,نورا علي,false,false,normal,2026-11-19,2026-11-19,2,1,1,1025.00,1025.00,0.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+330,عمر حسن,عمر حسن,false,false,normal,2026-11-19,2026-11-19,2,1,1,900.00,900.00,0.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+331,امل محمد,امل محمد,false,false,normal,2026-11-19,2026-11-19,2,1,1,4216.00,4216.00,1956.00,instapay,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+332,هاني عبد الله,هاني عبد الله,false,false,normal,2026-11-19,2026-11-19,2,1,1,320.00,320.00,0.00,instapay,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+333,عميل تجريبي,عميل تجريبي,false,true,test,2026-11-19,2026-11-19,2,1,1,1600.00,1600.00,1000.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+334,ندي سمير,ندي سمير,false,false,normal,2026-11-20,2026-11-20,1,1,1,125.00,125.00,0.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+335,محمود كريم,محمود كريم,false,false,normal,2026-11-20,2026-11-20,1,1,1,6950.00,6950.00,4950.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+336,ندي شريف,ندي شريف,false,false,normal,2026-11-20,2026-11-20,1,1,1,6000.00,6000.00,6000.00,,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+337,رانيا حمدي,رانيا حمدي,false,false,normal,2026-11-20,2026-11-20,1,1,1,3350.00,3350.00,0.00,instapay,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+338,سارة محمود,ساره محمود,false,false,normal,2026-11-20,2026-11-20,1,1,1,3975.00,3975.00,2375.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+339,رنا طارق,رنا طارق,false,false,normal,2026-11-20,2026-11-20,1,1,1,3475.00,3475.00,940.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+341,ملك رامي,ملك رامي,false,false,normal,2026-11-21,2026-11-21,0,1,1,1050.00,1050.00,0.00,instapay,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+342,نورا علي,نورا علي,false,false,normal,2026-11-21,2026-11-21,0,1,1,2100.00,2100.00,1500.00,instapay,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+343,فرح عادل,فرح عادل,false,false,normal,2026-11-21,2026-11-21,0,1,1,7898.00,7898.00,0.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+344,بدون اسم,,false,true,blank,2026-11-21,2026-11-21,0,1,1,630.00,630.00,30.00,instapay,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+345,امل محمد,امل محمد,false,false,normal,2026-11-21,2026-11-21,0,1,1,1200.00,1200.00,700.00,cash,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+346,هاني عبد الله,هاني عبد الله,false,false,normal,2026-11-21,2026-11-21,0,1,1,11500.00,11500.00,5000.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),
+347,عميل تجريبي,عميل تجريبي,false,true,test,2026-11-21,2026-11-21,0,1,1,555.00,555.00,0.00,instapay,false,false,false,3,1,1,311,5,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+348,ندي سمير,ندي سمير,false,false,normal,2026-11-21,2026-11-21,0,1,1,2805.00,2805.00,1805.00,cash,false,false,false,3,1,2,312,6,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,
+349,محمود كريم,محمود كريم,false,false,normal,2026-11-21,2026-11-21,0,1,1,5300.00,5300.00,1100.00,cash,false,false,false,3,1,3,313,7,champions,عملاء مميزون (High Value / Champions),

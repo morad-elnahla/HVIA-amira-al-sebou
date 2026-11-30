@@ -1,0 +1,4 @@
+﻿match_status,match_status_ar,status_order,rows_count,rows_pct,amount_as_recorded,rows_excl_flags,amount_excl_flags,amount_excl_flags_pct
+Matched,متطابق,1,0,0.0,0,0,0,0.0
+Probable,محتمل (دليل ضعيف),2,7,10.6,17182.82,7,17182.82,15.0
+Unmatched,غير متطابق,3,59,89.4,3096812.77,51,97312.77,85.0

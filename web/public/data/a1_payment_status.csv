@@ -1,0 +1,7 @@
+﻿customer_scope,payment_status,payment_status_ar,invoices,sales_net,collected,outstanding
+excl_test,PARTIAL,مدفوعة جزئيًا,41,239301.72,133840.00,105461.72
+excl_test,UNPAID,غير مدفوعة,3,8310.00,0.00,8310.00
+excl_test,PAID,مدفوعة بالكامل,329,753215.50,753215.50,0.00
+all,PARTIAL,مدفوعة جزئيًا,46,252266.72,138350.00,113916.72
+all,UNPAID,غير مدفوعة,3,8310.00,0.00,8310.00
+all,PAID,مدفوعة بالكامل,347,785397.50,785397.50,0.00

@@ -1,0 +1,38 @@
+﻿check_id,check_group,check_name,expected,actual,status,note_ar
+1,series,actual_sales_sum_equals_app1,1045974.22,1045974.22,PASS,مجموع الفعلي = صافي مبيعات App 1
+2,series,actual_sales_sum_equals_clean,1045974.22,1045974.22,PASS,نفس الرقم من clean.invoices_active مباشرة
+3,series,actual_orders_sum,396,396.00,PASS,396 أوردر غير ملغى (App 1)
+4,series,history_days,44,44,PASS,2026-10-09 إلى 2026-11-21
+5,series,zero_filled_days,7,7,PASS,أيام اتحطت صفر (مش NULL)
+6,series,zero_days_have_no_other_records,0,0,PASS,الأيام الصفرية مفيهاش أي حركة في أي جدول
+7,series,no_null_in_series,0,0,PASS,مفيش NULL في القيم
+8,forecast,sales_forecast_rows,14,14,PASS,أفق 14 يوم
+9,forecast,orders_forecast_rows,14,14,PASS,أفق 14 يوم
+10,forecast,band_order_violations,0,0,PASS,الحد الأدنى >= 0 وبين الأدنى والأعلى للتوقع
+11,forecast,models_with_mape_and_mae,8,8,PASS,4 موديلات × سلسلتين، كلهم بـ MAPE و MAE
+12,forecast,one_selected_model_per_series,2,2,PASS,موديل مختار لكل سلسلة
+13,forecast,backtest_rows,112,112,PASS,2 سلسلة × 4 موديلات × 14 يوم
+14,forecast,mae_recomputed_from_backtest_rows,0,0.00,PASS,أكبر فرق بين MAE في الجدول و MAE بعد إعادة حسابه من صفوف الـ Backtest
+15,forecast,coverage_recomputed_from_backtest_rows,0,0,PASS,عدد الأيام جوه النطاق في الملخص = اللي بيتعدّ من صفوف الـ Backtest
+16,alerts,customer_284_invoices,28,28,PASS,المرحلة 4: 28 فاتورة
+17,alerts,customer_284_distinct_days,10,10,PASS,المرحلة 4: 10 أيام
+18,alerts,largest_order,40000,40000.00,PASS,"المرحلة 3: أكبر أوردر 40,000"
+19,alerts,orders_5000_plus_count,55,55,PASS,المرحلة 3: 55 أوردر
+20,alerts,orders_5000_plus_value,507938,507938.00,PASS,"المرحلة 3: 507,938"
+21,alerts,price_outliers,34,34,PASS,المرحلة 3: 34 بند (24 أعلى + 10 أقل)
+22,alerts,price_outlier_toy_750_vs_10,75,75.00,PASS,لعب بلاستيك 750 والمرجع 10 = 75 ضعف
+23,alerts,treasury_million_rows,3,3,PASS,"3 × 1,000,000"
+24,alerts,treasury_minus_250_rows,4,4,PASS,4 × -250
+25,alerts,treasury_zero_rows,7,7,PASS,7 أصفار
+26,alerts,cost_above_price_lines,14,14,PASS,المرحلة 2/3: 14 بند
+27,alerts,cancelled_no_replacement_count,10,10,PASS,المرحلة 3: 10 فواتير
+28,alerts,cancelled_no_replacement_value,37485,37485.00,PASS,"المرحلة 3: 37,485"
+29,trace,alerts_without_source_ref,0,0,PASS,كل تنبيه ليه جدول ومرجع
+30,trace,invoice_alerts_orphans,0,0,PASS,رقم الفاتورة والـ id موجودين ومتطابقين في clean.invoices
+31,trace,item_alerts_orphans,0,0,PASS,البند موجود وتابع للفاتورة المذكورة في clean.invoice_items
+32,trace,treasury_alerts_orphans,0,0,PASS,صف الخزنة موجود وبنفس المبلغ
+33,trace,customer_alert_orphans,0,0,PASS,العميل موجود في clean.customers
+34,trace,statistical_alert_orphans,0,0,PASS,اليوم موجود، وأيام الشذوذ عليها فواتير فعلًا، والأيام الفاضية مفيهاش حاجة
+35,no_touch,tables_snapshotted,91,91,PASS,نفس عدد الجداول قبل وبعد
+36,no_touch,row_count_changes,0,0,PASS,عدد الصفوف في كل جدول زي ما هو
+37,no_touch,md5_changes,0,0,PASS,بصمة md5 للمحتوى زي ما هي

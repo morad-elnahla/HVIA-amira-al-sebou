@@ -1,0 +1,67 @@
+﻿treasury_id,treasury_date,treasury_amount,treasury_method,treasury_reason,flag_outlier,flag_suspicious,reason_mentions_online,match_status,match_status_ar,match_rule,unmatched_reason,candidate_payment_id,candidate_invoice_id,candidate_invoice_number,candidate_customer_id,candidate_payment_amount,candidate_payment_method,candidate_payment_date,amount_diff,days_diff,method_matches,evidence_strength,needs_human_review
+2,2026-10-09,420.94,cash,من باقي اوردر حسن محمد فاتورة غير مسجله ب سيستم,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+3,2026-10-09,72.24,cash,تحصيل فاتورة,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+4,2026-10-09,1204.38,cash,تحصيل فاتورة نوح كاش,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+6,2026-10-09,2207.05,cash,سداد باقي فاتورة نوح 1190,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+7,2026-10-09,3888.65,instapay,تحصيل فاتورة ليان,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+9,2026-10-10,905.20,cash,تحصيل فاتورة ب اسم محمود وسارة,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+10,2026-10-10,646.98,cash,تحصيل فاتورة ب اسم توانا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+12,2026-10-11,2692.06,cash,باقي اوردر علي,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+13,2026-10-11,6371.75,cash,باقي تحصيل اوردر سفيان وداليدا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+14,2026-10-12,1711.38,cash,تحصيل فاتورة ب اسم هاشم,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+15,2026-10-12,3148.96,cash,تحصيل فاتورة ب اسم تيا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+16,2026-10-12,2049.56,cash,تحصيل فاتورة ب اسم خيال وخديجه,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+17,2026-10-14,1081.10,cash,باقي اوردر فريده,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+18,2026-10-14,4238.27,cash,باقي اوردر ب اسم فارس,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+21,2026-10-14,2199.54,cash,باقي اوردر ب اسم موسي,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+22,2026-10-14,0.00,cash,باقي اوردر ب اسم مي,false,true,false,Unmatched,غير متطابق,,non_positive_amount,,,,,,,,,,,none,true
+23,2026-10-14,269.46,cash,باقي اوردر اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+26,2026-10-14,-250.00,cash,تحصيل فاتورة ب اسم هيا مهاب,false,true,false,Unmatched,غير متطابق,,non_positive_amount,,,,,,,,,,,none,true
+27,2026-10-14,194.15,cash,تحصيل فاتورة ب اسم مينا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+29,2026-10-14,6993.40,cash,تحصيل فاتورة ب اسم سليم احمد,false,false,false,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,53,50,INV-20261014-00050,43,7000.00,cash,2026-10-14,6.60,0,true,weak_near_amount,true
+30,2026-10-14,2972.12,cash,تحصيل فاتورة ب اسم جواينستا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+31,2026-10-14,1652.42,cash,من باقي اوردر غزل ويزن,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+34,2026-10-15,1000000.00,cash,باقي اوردر ب اسم يحي,true,false,false,Unmatched,غير متطابق,,outlier_amount,,,,,,,,,,,none,true
+35,2026-10-15,2497.64,cash,باقي اوردر اونلاين ب اسم سدن,false,false,true,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,70,66,INV-20261014-00066,56,2500.00,wallet,2026-10-14,2.36,-1,false,weak_near_amount,true
+37,2026-10-15,1.00,cash,باقي اورد باسم محمد رجب,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+40,2026-10-15,1059.05,cash,باقي اوردر ب اسم كينان اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+43,2026-10-16,2717.63,cash,باقي فاتورة ب اسم سدرة,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+44,2026-10-16,1046.44,cash,باقي اوردر مسك اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+46,2026-10-16,0.00,cash,تحصل اوردر اون لاين فاطمه,false,true,true,Unmatched,غير متطابق,,non_positive_amount,,,,,,,,,,,none,true
+49,2026-10-17,2385.48,cash,تحصيل بواليس اربيدو,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+50,2026-10-17,601.83,cash,من باقي اوردر حازم اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+52,2026-10-19,278.94,cash,باقي اوردر اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+56,2026-10-20,-250.00,cash,باقي اوردر اونلاين,false,true,true,Unmatched,غير متطابق,,non_positive_amount,,,,,,,,,,,none,true
+57,2026-10-20,237.60,cash,باقي اوردر اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+60,2026-10-20,10015.66,cash,باقي اوردر محمد جمال اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+62,2026-10-21,2072.11,cash,باقي اوردر اونلاين ب اسم عميل تجريبي,false,false,true,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,171,107,INV-20261017-00107,96,2080.00,cash,2026-10-22,7.89,1,true,weak_near_amount,true
+65,2026-10-22,3213.29,cash,باقي اوردر مريم اونلاين,false,false,true,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,193,159,INV-20261023-00159,148,3200.00,cash,2026-10-23,-13.29,1,true,weak_near_amount,true
+66,2026-10-22,18075.49,cash,باقي اوردر,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+69,2026-10-23,218.63,cash,تحصيل اوردر اون لاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+71,2026-10-24,594.37,cash,باقي اوردر ب اسم وتين كريم,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+74,2026-10-26,1000000.00,cash,باقي اوردر يونس,true,false,false,Unmatched,غير متطابق,,outlier_amount,,,,,,,,,,,none,true
+75,2026-10-26,1924.52,cash,من باقي اوردر ب اسم رحيم,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+80,2026-10-28,1411.39,cash,باقي اوردر تيا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+83,2026-10-29,389.17,cash,باقي اوردر يحيي,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+84,2026-10-29,1027.49,cash,من باقي اوردر سلطان اونلاين,false,false,true,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,269,158,INV-20261023-00158,147,1030.00,cash,2026-10-28,2.51,-1,true,weak_near_amount,true
+86,2026-10-31,3173.03,cash,باقي اوردر تيا,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+89,2026-11-02,945.29,cash,باقي اوردر ب اسم فارس وهنا اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+90,2026-11-03,317.16,cash,تحصيل باقي فاتورة ب اسم احمد / حنان,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+91,2026-11-03,1193.16,cash,باقي اوردر اسمي /احمد,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+94,2026-11-05,297.04,cash,باقي اوردر اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+96,2026-11-05,0.00,cash,باقي اوردر اونلاين,false,true,true,Unmatched,غير متطابق,,non_positive_amount,,,,,,,,,,,none,true
+99,2026-11-06,131.50,cash,باقي اوردر ايمان خالد اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+108,2026-11-11,282.32,cash,باقي اوردر اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+112,2026-11-11,1000000.00,cash,باقي اوردر اليانو,true,false,false,Unmatched,غير متطابق,,outlier_amount,,,,,,,,,,,none,true
+115,2026-11-11,1796.29,cash,باقي اوردر ب اسم رانسي من اول عشرة,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+123,2026-11-13,526.30,cash,باقي اوردر سند اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+125,2026-11-14,177.42,cash,باقي اوردر اونلاين ب اسم ماجده ابراهيم,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+126,2026-11-16,2425.12,cash,تحصيل فواتير فايتر,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+128,2026-11-17,464.85,cash,باقي اوردر اونلاين باسم حسن حجاج,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+130,2026-11-17,477.23,cash,باقي اوردر عمر,false,false,false,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+131,2026-11-18,67.57,cash,باقي اوردر اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+132,2026-11-18,899.93,cash,تحصيل فاتورة ب اسم مدام حنان اونلاين,false,false,true,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,559,395,INV-20261119-00395,330,900.00,cash,2026-11-19,0.07,1,true,weak_near_amount,true
+134,2026-11-19,1169.95,cash,باقي اوردر اونلاين مصطفي,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+135,2026-11-19,478.96,cash,باقي اوردر اونلاين,false,false,true,Probable,محتمل (دليل ضعيف),amount_within_0.5pct_within_1_day,,570,401,INV-20261119-00401,284,480.00,cash,2026-11-19,1.04,0,true,weak_near_amount,true
+137,2026-11-19,2698.55,cash,باقي اوردر اونلاين ب اسم ايلا,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true
+139,2026-11-21,2286.58,cash,باقي اوردر محمد احمد اونلاين,false,false,true,Unmatched,غير متطابق,,no_payment_within_tolerance,,,,,,,,,,,none,true

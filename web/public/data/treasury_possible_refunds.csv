@@ -1,0 +1,8 @@
+﻿expense_id,expense_date,amount,reason,method,refund_status,refund_status_ar,refunds_table_rows
+84,2026-10-17,260.00,مرتجع اوردر اونلاين ب اسم رويدا احمد,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0
+101,2026-10-19,200.00,مرتجع بيعه ليلي 7 قطع كونكريت و 7 شنط,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0
+165,2026-10-28,150.00,مرتجع مرايا,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0
+214,2026-11-02,1000.00,استرجاع اورددر مريم البنوته ف حضانه دا السبب,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0
+305,2026-11-13,240.00,مرتجع بريد,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0
+343,2026-11-18,65.00,مرتجع كيس باللونات,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0
+374,2026-11-21,400.00,استرجاع مكرميه,cash,possible_refund_unconfirmed,مرتجع محتمل - غير مؤكد (قرار إعادة التصنيف مفتوح ISS-090),0

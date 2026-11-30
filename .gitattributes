@@ -1,0 +1,8 @@
+# يمنع ويندوز من تحويل نهايات السطور (CRLF) في سكريبتات bash و SQL
+* text=auto
+*.sh text eol=lf
+*.sql text eol=lf
+*.py text eol=lf
+*.csv -text
+*.png binary
+*.ico binary

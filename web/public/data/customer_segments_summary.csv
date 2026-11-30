@@ -1,0 +1,9 @@
+﻿customer_scope,segment,segment_ar,segment_order,customers,customers_pct,revenue,revenue_pct,invoices,avg_revenue_per_customer,avg_recency_days,repeat_buyers
+all,champions,عملاء مميزون (High Value / Champions),1,53,16.2,318342.00,30.4,94,6006.45,9.8,9
+all,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),2,11,3.4,17970.00,1.7,27,1633.64,14.3,11
+all,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,3,76,23.2,127811.22,12.2,76,1681.73,10.1,0
+all,at_risk,معرّضون للفقد (At Risk / May Churn),4,187,57.2,581851.00,55.6,199,3111.50,33.1,11
+excl_test,champions,عملاء مميزون (High Value / Champions),1,51,16.5,309892.00,31.0,89,6076.31,9.5,8
+excl_test,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),2,10,3.2,15725.00,1.6,24,1572.50,14.5,10
+excl_test,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,3,71,23.0,122376.22,12.2,71,1723.61,10.6,0
+excl_test,at_risk,معرّضون للفقد (At Risk / May Churn),4,177,57.3,552834.00,55.2,189,3123.36,33.3,11

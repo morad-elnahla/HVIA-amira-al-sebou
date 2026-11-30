@@ -1,0 +1,28 @@
+﻿report_name,section,line_order,line_label_ar,amount,row_count,note_ar
+Accounting Summary,receipts,1,التحصيلات الفعلية من الفواتير (payments_effective),923747.50,568,من غير 3 دفعات مكررة على فواتير ملغاة
+Accounting Summary,receipts,2,دفعات مكررة على فواتير ملغاة (مستبعدة),2300.00,3,مستبعدة من التحصيل الفعلي
+Accounting Summary,payments_out,3,المصروفات (Payments),714650.00,363,كلها cash
+Accounting Summary,refunds,4,مرتجعات مسجّلة (جدول refunds),0,0,الجدول فاضي
+Accounting Summary,refunds,5,مرتجعات محتملة داخل المصروفات (غير مؤكدة),2315.00,7,مش متعدّلة؛ قرار إعادة التصنيف مفتوح
+Accounting Summary,cash_position,11,رصيد الخزنة: أ) كما في الداتا,3424079.92,115,إضافات الخزنة المضمّنة: 3214982.42
+Accounting Summary,cash_position,12,رصيد الخزنة: ب) بعد استبعاد الـ flags الواضحة,425079.92,101,إضافات الخزنة المضمّنة: 215982.42
+Accounting Summary,cash_position,13,رصيد الخزنة: ج) بعد استبعاد المحتمل عدّه مرتين,310584.33,43,إضافات الخزنة المضمّنة: 101486.83
+Accounting Summary,cash_position,14,رصيد الخزنة: ج-بديل) استبعاد Matched و Probable فقط,407897.10,94,إضافات الخزنة المضمّنة: 198799.60
+Reconciliation Report,match_status,41,مطابقة الـ 66 صف - متطابق,0,0,اشتباه محتاج مراجعة، مش حكم نهائي
+Reconciliation Report,match_status,42,مطابقة الـ 66 صف - محتمل (دليل ضعيف),17182.82,7,اشتباه محتاج مراجعة، مش حكم نهائي
+Reconciliation Report,match_status,43,مطابقة الـ 66 صف - غير متطابق,3096812.77,59,اشتباه محتاج مراجعة، مش حكم نهائي
+Reconciliation Report,placebo,50,متوسط تطابقات ضعيفة بالصدفة (placebo) من 58 صف,,4.1,الحقيقي: 7 من 58
+Reconciliation Report,mismatches,61,اشتباهات - دفعة مكررة على فاتورة ملغاة (مستبعدة),2300.00,3,duplicate_payment_cancelled
+Reconciliation Report,mismatches,62,اشتباهات - مبلغ صفر أو سالب,-1000.00,11,non_positive_amount
+Reconciliation Report,mismatches,63,"اشتباهات - مبلغ ضخم غير منطقي (1,000,000)",3000000.00,3,outlier_amount
+Reconciliation Report,mismatches,64,اشتباهات - مرتجع محتمل مسجّل كمصروف,2315.00,7,possible_refund
+Reconciliation Report,mismatches,65,اشتباهات - مطابقة ضعيفة بفرق في المبلغ,17182.82,7,probable_amount_difference
+Reconciliation Report,mismatches,66,اشتباهات - إيصال مش لاقيين له دفعة,97312.77,51,unmatched_receipt
+Treasury Report,receipts_by_method,21,تحصيلات فواتير - cash,680502.50,447,payments_effective
+Treasury Report,receipts_by_method,22,تحصيلات فواتير - instapay,206990.00,98,payments_effective
+Treasury Report,receipts_by_method,23,تحصيلات فواتير - wallet,36255.00,23,payments_effective
+Treasury Report,additions_flags,30,إضافات الخزنة - كلها (كما في الداتا),3214982.42,115,treasury_additions
+Treasury Report,additions_flags,31,"إضافات - مبالغ outlier (1,000,000)",3000000.00,3,flag_outlier
+Treasury Report,additions_flags,32,إضافات - صفر/سالب,-1000.00,11,flag_suspicious
+Treasury Report,additions_flags,33,إضافات - باقي أوردر/تحصيل (محتمل عدّ مزدوج) من غير outlier/سالب,114495.59,58,flag_possible_double_count
+Treasury Report,additions_flags,34,إضافات - من غير أي علامة,101486.83,43,مفيش flags

@@ -1,0 +1,194 @@
+{
+ "a1_invoices.csv": {
+  "source": "a1_invoices.csv",
+  "sha256": "263e9070b7778c58221ceba3ef6e300a0a2707265504a090656ca8c2128b5bdd"
+ },
+ "a1_branch_summary.csv": {
+  "source": "a1_branch_summary.csv",
+  "sha256": "881cf485284b8231ee54f5b0281c7098c2058a4b840160c220ccf8bedb3fa262"
+ },
+ "a2_profit_trend.csv": {
+  "source": "a2_profit_trend.csv",
+  "sha256": "d4c71dc3534a5c15ea44dac1c902f78e3f65ea60c6c71a2e673044ccd0068174"
+ },
+ "a2_whatif_portfolio.csv": {
+  "source": "a2_whatif_portfolio.csv",
+  "sha256": "b61815bcfbfaa892b91e027d28e09c3c768ade557a78a4a6926ddcc9f32b7793"
+ },
+ "a1_kpi_summary.csv": {
+  "source": "a1_kpi_summary.csv",
+  "sha256": "e80b8cb7baab23e722ecae1e2c70dc768bf883a5fb31edc4aa802d9b0ffc8a20"
+ },
+ "a2_unknown_profit_items.csv": {
+  "source": "a2_unknown_profit_items.csv",
+  "sha256": "0324704f84a200c7f93256d1eabc4844e6c75f765ed136d9da6fa2dcb03399e8"
+ },
+ "a2_whatif_products.csv": {
+  "source": "a2_whatif_products.csv",
+  "sha256": "3c7f3a2a6092c66080cf143fe058e9d63074364cb5290dd54ae7773196f93765"
+ },
+ "a2_margin_bands.csv": {
+  "source": "a2_margin_bands.csv",
+  "sha256": "b497c37e7c89d5634037bfc587c283130cb1cdb72130d22066153168e0f667c0"
+ },
+ "a1_rep_summary.csv": {
+  "source": "a1_rep_summary.csv",
+  "sha256": "538756cf2a5737d75023537dd86f15f17d3b5ecb51321f6f4db2c0db726833fc"
+ },
+ "a2_kpi_summary.csv": {
+  "source": "a2_kpi_summary.csv",
+  "sha256": "9a36915f440eaf90e94dca0ce45e1c1dcd08bfe6f710c64d4ac13de9d2b38655"
+ },
+ "a1_payment_status.csv": {
+  "source": "a1_payment_status.csv",
+  "sha256": "9c2a65e9b41c0ebbf30fc5b58820d858329efb18a83168725aa76373e948226b"
+ },
+ "a2_line_facts.csv": {
+  "source": "a2_line_facts.csv",
+  "sha256": "b20f922c3e175fdb815e13f89eec7f013fd8b33b62684b698df4ba5be1528a49"
+ },
+ "a1_payment_methods.csv": {
+  "source": "a1_payment_methods.csv",
+  "sha256": "7927a8235b63c0fcef3752ed79693fde021040e9ad160c2a10550edafe6eefe0"
+ },
+ "a2_product_margin.csv": {
+  "source": "a2_product_margin.csv",
+  "sha256": "1a9de1469298642f64bb1de3e6cc937c0069bc92af63b8d9836701884844cf6b"
+ },
+ "app12_reconciliation_checks.csv": {
+  "source": "app12_reconciliation_checks.csv",
+  "sha256": "18980835b2ae007a9c559ab25d4231de53432d464e8ff243ee04447b0d6062ad"
+ },
+ "a2_cost_analysis.csv": {
+  "source": "a2_cost_analysis.csv",
+  "sha256": "6e87d152227ec15eca013a50d1d49a4c44e62bb2f2b852380f5681a5d71e34d4"
+ },
+ "a1_customer_quality.csv": {
+  "source": "a1_customer_quality.csv",
+  "sha256": "cfbad8a024deb0d8e39e9e37014d9b8b147e97353929829f2f930fdddb1f8e2b"
+ },
+ "a1_trend.csv": {
+  "source": "a1_trend.csv",
+  "sha256": "43707090341b29c5f9635be9b86b1372f75ad7212ff0caf0f821dd4f1d8ee627"
+ },
+ "treasury_position_scenarios.csv": {
+  "source": "treasury_position_scenarios.csv",
+  "sha256": "29351cc85a4c92e7a54741cb8b0a14e715d551b318e5a354b3104178a9b3f4a5"
+ },
+ "repeat_purchase_summary.csv": {
+  "source": "repeat_purchase_summary.csv",
+  "sha256": "97ee917e2c866a0affb4f9cfc5248d060ad098e0521f7996a804de3b10902a76"
+ },
+ "treasury_mismatches.csv": {
+  "source": "treasury_mismatches.csv",
+  "sha256": "c92df15cc8f0fa359c6fac15d91c46dbd71853a5541d69dbb7d42c70c59438a3"
+ },
+ "repeat_frequency_distribution.csv": {
+  "source": "repeat_frequency_distribution.csv",
+  "sha256": "f12ba177608124d67a66e9cd58f91a11551c0059674066b6c53fe9d795483e2f"
+ },
+ "customer_rfm.csv": {
+  "source": "customer_rfm.csv",
+  "sha256": "17ea42b320149045c001a588bd245711985d5453b993f77b35e570b78913b045"
+ },
+ "rfm_heatmap.csv": {
+  "source": "rfm_heatmap.csv",
+  "sha256": "811d2c8bf65a1259210c993ad2ee89a98b4f71dbf78ed4445759347a6bde1bad"
+ },
+ "treasury_reconciliation_detail.csv": {
+  "source": "treasury_reconciliation_detail.csv",
+  "sha256": "3c86bc49f1495d2c203a0c92bda5a09f7122b9684157ffc332ab2b2f517b53a3"
+ },
+ "treasury_match_placebo.csv": {
+  "source": "treasury_match_placebo.csv",
+  "sha256": "c4d14e10d203deb89b5ff0f9cfcfdbf78ca9c740eab9be58d39bf7a3114a9055"
+ },
+ "treasury_report_summary.csv": {
+  "source": "treasury_report_summary.csv",
+  "sha256": "7f4d60d72a33701e54032d760999e90da620e5f196d5ce214f67c8582fd820c5"
+ },
+ "segment_top_products.csv": {
+  "source": "segment_top_products.csv",
+  "sha256": "5df4f809f56dcf2e2ba55f21ac8270af4c4cbeba2e09802f52b8195bb1e593de"
+ },
+ "rfm_thresholds.csv": {
+  "source": "rfm_thresholds.csv",
+  "sha256": "ef563b417e830dc3aeb6b0274f5588d7fb1b52e318010aa722abcfcb9ee12117"
+ },
+ "retention_cohorts.csv": {
+  "source": "retention_cohorts.csv",
+  "sha256": "45671937c04b9909feb33d960f7f8b84a572aa3c5060cd0a5fed4cfc7c9cac5a"
+ },
+ "segment_payment_methods.csv": {
+  "source": "segment_payment_methods.csv",
+  "sha256": "dddbf1e1ab7ba0db06fef606d4ed8e291e239f045f5892a74b9cb3831633ce7e"
+ },
+ "treasury_reconciliation_summary.csv": {
+  "source": "treasury_reconciliation_summary.csv",
+  "sha256": "72fad9042f96eb05d266ca9b746a1f1d208cac0c2b67cd307e012bc5960df53d"
+ },
+ "customer_segments_summary.csv": {
+  "source": "customer_segments_summary.csv",
+  "sha256": "7d0cbc08f736f27ad65bb0d9c8bcf2df2eaf40d2423f9935d3ce8c8c376cd657"
+ },
+ "customer_next_actions.csv": {
+  "source": "customer_next_actions.csv",
+  "sha256": "9444e596307f2d9bc4ed2766681a9b37766eb06adadefdb89a420fe99052324b"
+ },
+ "app34_reconciliation_checks.csv": {
+  "source": "app34_reconciliation_checks.csv",
+  "sha256": "bb4df249ef3192459c366f5788e9be708ea7bc819540583c917a3cfc0cb1e9f4"
+ },
+ "treasury_cash_movement_daily.csv": {
+  "source": "treasury_cash_movement_daily.csv",
+  "sha256": "e0372af14841f244d37428c025182037003d6e43d7d57063d211d4579f4edb97"
+ },
+ "treasury_possible_refunds.csv": {
+  "source": "treasury_possible_refunds.csv",
+  "sha256": "6cc0d3631218e1da2c6d25bbe63cd1ec529e9d63580001cc88feb7031bdab1e9"
+ },
+ "forecast_summary.csv": {
+  "source": "forecast_summary.csv",
+  "sha256": "b8de1f0b3931c159a5026094544e1f19033cee533cf9a4f519d66d18bc2028fb"
+ },
+ "forecast_daily_orders.csv": {
+  "source": "forecast_daily_orders.csv",
+  "sha256": "30d01a1748ff86b09572ffe99135ce87bf9bb81902db91786f5f08cc2b625edf"
+ },
+ "forecast_components.csv": {
+  "source": "forecast_components.csv",
+  "sha256": "7fa3420ca7cd27dcaaef086d92998471a84c30da1e0de4299f893d859d2667a9"
+ },
+ "forecast_feasibility.csv": {
+  "source": "forecast_feasibility.csv",
+  "sha256": "ebd276ddc0b84d88ca5914bc6b7110149d3c20eb41f37b4fcafeeadd8367d854"
+ },
+ "forecast_model_comparison.csv": {
+  "source": "forecast_model_comparison.csv",
+  "sha256": "5c4dbf2231858a3c9635bfa2fc05714e54e3fc3865e35370b0bb90ee550f2a43"
+ },
+ "anomaly_summary.csv": {
+  "source": "anomaly_summary.csv",
+  "sha256": "ab8ea922f8503fb26300132699f24b5d6f4a7a372f6de4f1aba0bf899ab14fde"
+ },
+ "app5_reconciliation_checks.csv": {
+  "source": "app5_reconciliation_checks.csv",
+  "sha256": "ea9d8080932a70a7e77e54ed2aef92b7c0e1ed35ceb6061a369d56d1777fd074"
+ },
+ "forecast_daily_sales.csv": {
+  "source": "forecast_daily_sales.csv",
+  "sha256": "fb6a40696712bd29cf95f20ef87e3eac63dba4e2513b435e244651ad74336d72"
+ },
+ "anomaly_alerts.csv": {
+  "source": "anomaly_alerts.csv",
+  "sha256": "caaded4c20fff6edc05562f417b9b7eb4dc12e4925a2495b4158e8dc7552ccc6"
+ },
+ "forecast_backtest_daily.csv": {
+  "source": "forecast_backtest_daily.csv",
+  "sha256": "58ed310dfbd25d4e3956314935af5de4e96579e049f298ebfdd9e3da38cd117a"
+ },
+ "forecast_weekday_effects.csv": {
+  "source": "forecast_weekday_effects.csv",
+  "sha256": "056c34b8f36fb91ad07f76f83cf4bcadd65d24260aec5b521f5cca46dab71c85"
+ }
+}

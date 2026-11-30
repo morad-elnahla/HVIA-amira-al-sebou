@@ -1,0 +1,7 @@
+﻿customer_scope,method,method_ar,payments_count,amount,share_pct
+excl_test,cash,نقدي,423,654665.50,73.80
+excl_test,instapay,إنستاباي,92,196135.00,22.11
+excl_test,wallet,محفظة إلكترونية,23,36255.00,4.09
+all,cash,نقدي,447,680502.50,73.67
+all,instapay,إنستاباي,98,206990.00,22.41
+all,wallet,محفظة إلكترونية,23,36255.00,3.92

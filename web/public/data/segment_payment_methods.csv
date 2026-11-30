@@ -1,0 +1,23 @@
+﻿customer_scope,segment,segment_ar,payment_method,collected_amount,payments_count,customers
+all,at_risk,معرّضون للفقد (At Risk / May Churn),cash,366686.00,234,162
+all,at_risk,معرّضون للفقد (At Risk / May Churn),instapay,129550.00,48,41
+all,at_risk,معرّضون للفقد (At Risk / May Churn),wallet,35055.00,21,20
+all,champions,عملاء مميزون (High Value / Champions),cash,224941.00,107,49
+all,champions,عملاء مميزون (High Value / Champions),instapay,36200.00,16,11
+all,champions,عملاء مميزون (High Value / Champions),wallet,200.00,1,1
+all,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),cash,13250.00,25,11
+all,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),instapay,3720.00,3,3
+all,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,cash,75625.50,81,56
+all,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,instapay,37520.00,31,23
+all,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,wallet,1000.00,1,1
+excl_test,at_risk,معرّضون للفقد (At Risk / May Churn),cash,352469.00,222,154
+excl_test,at_risk,معرّضون للفقد (At Risk / May Churn),instapay,120500.00,45,38
+excl_test,at_risk,معرّضون للفقد (At Risk / May Churn),wallet,35055.00,21,20
+excl_test,champions,عملاء مميزون (High Value / Champions),cash,217166.00,101,47
+excl_test,champions,عملاء مميزون (High Value / Champions),instapay,36200.00,16,11
+excl_test,champions,عملاء مميزون (High Value / Champions),wallet,200.00,1,1
+excl_test,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),cash,12005.00,22,10
+excl_test,loyal_repeat,عملاء متكررون (Loyal / Repeat Buyers),instapay,3720.00,3,3
+excl_test,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,cash,73025.50,78,54
+excl_test,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,instapay,35715.00,28,20
+excl_test,new_one_time,عملاء جدد - شراء مرة واحدة حديثة,wallet,1000.00,1,1

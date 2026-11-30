@@ -1,0 +1,22 @@
+# node / build
+node_modules/
+dist/
+.tanstack/
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# secrets / env
+.env*
+# editors / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# raw data (not pushed; keep the file locally in data/raw/)
+data/raw/*
+!data/raw/.gitkeep

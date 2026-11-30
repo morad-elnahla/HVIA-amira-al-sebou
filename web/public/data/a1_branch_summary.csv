@@ -1,0 +1,5 @@
+﻿customer_scope,branch_id,branch_name,orders,sales_net,collections,outstanding,cancelled_orders,cancelled_value,has_sales
+excl_test,1,المعرض,373,1000827.22,887055.50,113771.72,12,42665.00,true
+excl_test,2,المخزن الرئيسي,0,0.00,0.00,0.00,0,0.00,false
+all,1,المعرض,396,1045974.22,923747.50,122226.72,13,42665.00,true
+all,2,المخزن الرئيسي,0,0.00,0.00,0.00,0,0.00,false

@@ -1,0 +1,276 @@
+﻿check_id,issue_id,issue_type,severity,issue_status,table_name,description,before_value,after_value,expected_after,status,note
+B01,ISS-001,customers_blank_or_na_name,Med,APPLIED,customers,اسم فاضي/N/A: مفيش اسم نضيف لسه مش NULL,11,0,0,PASS,
+B02,ISS-002,customers_phone_placeholder,High,APPLIED,customers,تليفون غير صالح: مفيش واحد لسه مش معلّم phone_is_valid = false,335,0,0,PASS,
+B03,ISS-003,customers_email_placeholder,Med,APPLIED,customers,إيميل وهمي: مفيش email_clean غير NULL,335,0,0,PASS,
+B04,ISS-004,customers_notes_placeholder,Low,APPLIED,customers,ملاحظات فاضية/N/A: مفيش notes_clean غير NULL,102,0,0,PASS,
+B05,ISS-006,customer_addresses_placeholder,Low,APPLIED,customer_addresses,عنوان فاضي/N/A: مفيش address_clean غير NULL,111,0,0,PASS,
+B06,ISS-014,branches_placeholder_contact,Low,APPLIED,branches,تليفون فرع '00'/عنوان فاضي: مفيش *_clean غير NULL,2,0,0,PASS,
+B07,ISS-011,invoice_items_zero_cost,High,APPLIED,invoice_items,تكلفة صفر: كل البنود معلّمة cost_known = false,324,0,0,PASS,
+B08,ISS-054,negative_values,High,APPLIED,products,سعر بيع -10: مفيش واحد لسه في clean.products,11,0,0,PASS,
+B09,ISS-053,negative_values,High,APPLIED,products,تكلفة -10: مفيش واحد لسه في clean.products,11,0,0,PASS,
+B10,ISS-059,sentinel_values,High,APPLIED,products,سعر بيع 999999.99: مفيش واحد لسه,6,0,0,PASS,
+B11,ISS-058,sentinel_values,High,APPLIED,products,تكلفة 999999.99: مفيش واحد لسه,6,0,0,PASS,
+B12,ISS-072,product_catalog_price_vs_sold_price,High,APPLIED,invoice_items,بنود سعرها بعيد 10 أضعاف عن الكتالوج: مفيش بند منتجه غير معلّم,38,0,0,PASS,
+B13,ISS-055,negative_values,High,APPLIED,treasury_additions,خزنة سالب: كلها flag_suspicious,4,0,0,PASS,
+B14,ISS-057,zero_values,Med,APPLIED,treasury_additions,خزنة صفر: كلها flag_suspicious,7,0,0,PASS,
+B15,ISS-094,treasury_opening_balance_zero,Low,APPLIED,treasury_additions,رصيد أول المدة صفر: معلّم flag_suspicious,1,0,0,PASS,
+B16,ISS-060,sentinel_values,High,APPLIED,treasury_additions,"خزنة 1,000,000: كلها flag_outlier",3,0,0,PASS,
+B17,ISS-091,treasury_additions_look_like_collections,High,APPLIED,treasury_additions,خزنة باقي/تحصيل: كلها flag_possible_double_count,66,0,0,PASS,
+B18,ISS-079,cancelled_invoices_with_payments,High,APPLIED,invoices,فواتير ملغاة عليها دفعات: كلها موثّق ليها بديل,3,0,0,PASS,
+B19,ISS-080,cancelled_invoice_payments_repeated_on_replacement,High,APPLIED,payments,دفعات الملغي المكررة: كلها معلّمة ومستبعدة من payments_effective,3,0,0,PASS,
+B201,ISS-018,arabic_extra_spaces,Med,APPLIED,customers,customers.name_clean: مسافات زايدة (بعد التنضيف),22,0,0,PASS,
+B202,ISS-030,orthography_variant_groups,Med,APPLIED,customers,customers: صفوف في مجموعات إملاء مختلفة (نفس المجموعة لازم ليها نفس name_normalized),127,0,0,PASS,
+B203,ISS-024,arabic_indic_digits,Low,APPLIED,products,products.name_clean: أرقام هندية (بعد التنضيف),1,0,0,PASS,
+B204,ISS-032,orthography_variant_groups,Med,APPLIED,products,products: صفوف في مجموعات إملاء مختلفة (نفس المجموعة لازم ليها نفس name_normalized),2,0,0,PASS,
+B205,ISS-020,arabic_extra_spaces,Med,APPLIED,invoice_items,invoice_items.product_name_clean: مسافات زايدة (بعد التنضيف),7,0,0,PASS,
+B206,ISS-023,arabic_indic_digits,Low,APPLIED,invoice_items,invoice_items.product_name_clean: أرقام هندية (بعد التنضيف),1,0,0,PASS,
+B207,ISS-031,orthography_variant_groups,Med,APPLIED,invoice_items,invoice_items: صفوف في مجموعات إملاء مختلفة (نفس المجموعة لازم ليها نفس product_name_normalized),9,0,0,PASS,
+B208,ISS-021,arabic_extra_spaces,Med,APPLIED,sales_people,sales_people.name_clean: مسافات زايدة (بعد التنضيف),1,0,0,PASS,
+B209,ISS-033,orthography_variant_groups,Med,APPLIED,sales_people,sales_people: صفوف في مجموعات إملاء مختلفة (نفس المجموعة لازم ليها نفس name_normalized),2,0,0,PASS,
+B210,ISS-022,arabic_extra_spaces,Med,APPLIED,treasury_additions,treasury_additions.reason_clean: مسافات زايدة (بعد التنضيف),1,0,0,PASS,
+B211,ISS-025,arabic_indic_digits,Low,APPLIED,treasury_additions,treasury_additions.reason_clean: أرقام هندية (بعد التنضيف),1,0,0,PASS,
+B212,ISS-034,orthography_variant_groups,Med,APPLIED,treasury_additions,treasury_additions: صفوف في مجموعات إملاء مختلفة (نفس المجموعة لازم ليها نفس reason_normalized),8,0,0,PASS,
+B213,ISS-019,arabic_extra_spaces,Med,APPLIED,expenses,expenses.reason_clean: مسافات زايدة (بعد التنضيف),3,0,0,PASS,
+F01,,,,,,إجمالي الفواتير (كل الحالات),1088639.22,1088639.22,SAME,PASS,
+F02,,,,,,إجمالي الفواتير غير الملغاة,1045974.22,1045974.22,SAME,PASS,
+F03,,,,,,مجموع المدفوع في الفواتير,926047.50,926047.50,SAME,PASS,
+F04,,,,,,مجموع المتبقي في الفواتير,162591.72,162591.72,SAME,PASS,
+F05,,,,,,مجموع الخصومات,9456.00,9456.00,SAME,PASS,
+F06,,,,,,مجموع line_total لبنود الفواتير,1098095.22,1098095.22,SAME,PASS,
+F07,,,,,,مجموع كل الدفعات (clean.payments، بدون استبعاد),926047.50,926047.50,SAME,PASS,
+F08,,,,,,مجموع المصروفات,714650.00,714650.00,SAME,PASS,
+F09,,,,,,"مجموع الخزنة (من غير حذف أي مبلغ حتى 1,000,000)",3214982.42,3214982.42,SAME,PASS,
+F10,,,,,payments,مجموع payments_effective = مجموع الدفعات - دفعات الفواتير الملغاة 5 و21 و39,923747.50,923747.50,SAME,PASS,
+F11,,,,,payments,تسوية: مجموع payments_effective = مجموع paid_amount للفواتير غير الملغاة,923747.50,923747.50,SAME,PASS,
+F12,,,,,invoices,إجمالي الفاتورة = subtotal - خصم + شحن (عدد المخالفات),0,0,0,PASS,
+F13,,,,,invoices,subtotal = مجموع line_total للبنود (عدد المخالفات),0,0,0,PASS,
+F14,,,,,invoice_items,line_total = الكمية × السعر (عدد المخالفات),0,0,0,PASS,
+F15,,,,,invoices,المدفوع = مجموع الدفعات في clean.payments (عدد المخالفات),0,0,0,PASS,
+F16,,,,,invoices,المدفوع <= الإجمالي (عدد المخالفات),0,0,0,PASS,
+F17,,,,,invoices,المتبقي = الإجمالي - المدفوع (عدد المخالفات),0,0,0,PASS,
+F18,,,,,invoices,حالة السداد تطابق المبالغ (عدد المخالفات),0,0,0,PASS,
+F19,,,,,,عدد الـ Foreign Keys في clean = public,70,70,SAME,PASS,
+F20,,,,,customers,ما فيش دمج عملاء: عدد العملاء بنفس الـ ids,335,335,SAME,PASS,
+I01,ISS-043,duplicate_customers_exact_name,High,APPLIED,customers,تكرار العملاء بنفس الاسم (صفوف في مجموعات): ما اتدمجوش بقرار 1,307,307,SAME,PASS,
+I02,ISS-044,duplicate_customers_normalized_name,High,APPLIED,customers,أسماء العملاء الفريدة بعد التوحيد (name_normalized): للمعلومية فقط,37,37,INFO,INFO,
+R-approval_requests,,,,,approval_requests,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-audit_logs,,,,,audit_logs,عدد الصفوف في clean = public,2297,2297,SAME,PASS,
+R-backup_records,,,,,backup_records,عدد الصفوف في clean = public,3,3,SAME,PASS,
+R-branches,,,,,branches,عدد الصفوف في clean = public,2,2,SAME,PASS,
+R-business_rules,,,,,business_rules,عدد الصفوف في clean = public,6,6,SAME,PASS,
+R-categories,,,,,categories,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-customer_addresses,,,,,customer_addresses,عدد الصفوف في clean = public,330,330,SAME,PASS,
+R-customers,,,,,customers,عدد الصفوف في clean = public,335,335,SAME,PASS,
+R-expenses,,,,,expenses,عدد الصفوف في clean = public,363,363,SAME,PASS,
+R-importer_credit_payments,,,,,importer_credit_payments,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-importer_credits,,,,,importer_credits,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-inventory_counts,,,,,inventory_counts,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-inventory_locations,,,,,inventory_locations,عدد الصفوف في clean = public,3,3,SAME,PASS,
+R-inventory_movements,,,,,inventory_movements,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-inventory_stocks,,,,,inventory_stocks,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-inventory_transfers,,,,,inventory_transfers,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-invoice_items,,,,,invoice_items,عدد الصفوف في clean = public,1213,1213,SAME,PASS,
+R-invoice_versions,,,,,invoice_versions,عدد الصفوف في clean = public,19,19,SAME,PASS,
+R-invoices,,,,,invoices,عدد الصفوف في clean = public,409,409,SAME,PASS,
+R-manual_product_suggestions,,,,,manual_product_suggestions,عدد الصفوف في clean = public,1241,1241,SAME,PASS,
+R-nexus_files,,,,,nexus_files,عدد الصفوف في clean = public,15,15,SAME,PASS,
+R-nexus_messages,,,,,nexus_messages,عدد الصفوف في clean = public,235,235,SAME,PASS,
+R-nexus_records,,,,,nexus_records,عدد الصفوف في clean = public,18,18,SAME,PASS,
+R-nexus_sessions,,,,,nexus_sessions,عدد الصفوف في clean = public,40,40,SAME,PASS,
+R-notifications,,,,,notifications,عدد الصفوف في clean = public,1716,1716,SAME,PASS,
+R-partner_transactions,,,,,partner_transactions,عدد الصفوف في clean = public,79,79,SAME,PASS,
+R-partners,,,,,partners,عدد الصفوف في clean = public,3,3,SAME,PASS,
+R-payment_proofs,,,,,payment_proofs,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-payments,,,,,payments,عدد الصفوف في clean = public,571,571,SAME,PASS,
+R-products,,,,,products,عدد الصفوف في clean = public,461,461,SAME,PASS,
+R-refunds,,,,,refunds,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-report_runs,,,,,report_runs,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-sales_people,,,,,sales_people,عدد الصفوف في clean = public,6,6,SAME,PASS,
+R-sales_targets,,,,,sales_targets,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-scheduled_reports,,,,,scheduled_reports,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-supplier_importers,,,,,supplier_importers,عدد الصفوف في clean = public,3,3,SAME,PASS,
+R-supplier_payments,,,,,supplier_payments,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-supplier_purchase_items,,,,,supplier_purchase_items,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-supplier_purchases,,,,,supplier_purchases,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-system_settings,,,,,system_settings,عدد الصفوف في clean = public,0,0,SAME,PASS,
+R-treasury_additions,,,,,treasury_additions,عدد الصفوف في clean = public,115,115,SAME,PASS,
+R-users,,,,,users,عدد الصفوف في clean = public,9,9,SAME,PASS,
+O-approval_requests,,,,,approval_requests,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-audit_logs,,,,,audit_logs,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-backup_records,,,,,backup_records,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-branches,,,,,branches,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-business_rules,,,,,business_rules,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-categories,,,,,categories,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-customer_addresses,,,,,customer_addresses,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-customers,,,,,customers,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-expenses,,,,,expenses,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-importer_credit_payments,,,,,importer_credit_payments,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-importer_credits,,,,,importer_credits,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-inventory_counts,,,,,inventory_counts,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-inventory_locations,,,,,inventory_locations,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-inventory_movements,,,,,inventory_movements,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-inventory_stocks,,,,,inventory_stocks,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-inventory_transfers,,,,,inventory_transfers,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-invoice_items,,,,,invoice_items,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-invoice_versions,,,,,invoice_versions,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-invoices,,,,,invoices,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-manual_product_suggestions,,,,,manual_product_suggestions,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-nexus_files,,,,,nexus_files,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-nexus_messages,,,,,nexus_messages,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-nexus_records,,,,,nexus_records,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-nexus_sessions,,,,,nexus_sessions,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-notifications,,,,,notifications,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-partner_transactions,,,,,partner_transactions,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-partners,,,,,partners,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-payment_proofs,,,,,payment_proofs,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-payments,,,,,payments,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-products,,,,,products,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,من غير sale_price و cost_price (NULLIFY مقصود، والأصل في *_original)
+O-refunds,,,,,refunds,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-report_runs,,,,,report_runs,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-sales_people,,,,,sales_people,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-sales_targets,,,,,sales_targets,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-scheduled_reports,,,,,scheduled_reports,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-supplier_importers,,,,,supplier_importers,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-supplier_payments,,,,,supplier_payments,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-supplier_purchase_items,,,,,supplier_purchase_items,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-supplier_purchases,,,,,supplier_purchases,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-system_settings,,,,,system_settings,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-treasury_additions,,,,,treasury_additions,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-users,,,,,users,الأعمدة الأصلية في clean مطابقة للأصل (بصمة md5),1,1,SAME,PASS,
+O-products-prices,,,,,products,sale_price_original / cost_price_original = أسعار public بالظبط (عدد المخالفات),0,0,0,PASS,
+P-approval_requests,,,,,approval_requests,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-audit_logs,,,,,audit_logs,public ما اتغيّرش (بصمة قبل = بصمة بعد),2297,2297,SAME,PASS,md5=a58d124450a2b09b242e5f8e793b8237
+P-backup_records,,,,,backup_records,public ما اتغيّرش (بصمة قبل = بصمة بعد),3,3,SAME,PASS,md5=4de5763800b5aa95539c85e23e250720
+P-branches,,,,,branches,public ما اتغيّرش (بصمة قبل = بصمة بعد),2,2,SAME,PASS,md5=72ff23ef5d33915565d69d43f9fa7f36
+P-business_rules,,,,,business_rules,public ما اتغيّرش (بصمة قبل = بصمة بعد),6,6,SAME,PASS,md5=8192155cc6bb00e7d04ec21bbc8e7322
+P-categories,,,,,categories,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-customer_addresses,,,,,customer_addresses,public ما اتغيّرش (بصمة قبل = بصمة بعد),330,330,SAME,PASS,md5=07674dd87bc6d7e5eccf0cc4e15a147a
+P-customers,,,,,customers,public ما اتغيّرش (بصمة قبل = بصمة بعد),335,335,SAME,PASS,md5=31a088e53507d664ed7b52e9617eda78
+P-expenses,,,,,expenses,public ما اتغيّرش (بصمة قبل = بصمة بعد),363,363,SAME,PASS,md5=e593ba9c92c8fe6a7f409ca50be15fba
+P-importer_credit_payments,,,,,importer_credit_payments,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-importer_credits,,,,,importer_credits,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-inventory_counts,,,,,inventory_counts,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-inventory_locations,,,,,inventory_locations,public ما اتغيّرش (بصمة قبل = بصمة بعد),3,3,SAME,PASS,md5=165c3c044ee55b4062d684ab9faec3dc
+P-inventory_movements,,,,,inventory_movements,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-inventory_stocks,,,,,inventory_stocks,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-inventory_transfers,,,,,inventory_transfers,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-invoice_items,,,,,invoice_items,public ما اتغيّرش (بصمة قبل = بصمة بعد),1213,1213,SAME,PASS,md5=6a04baf6953f5f788ebfb245273ef677
+P-invoice_versions,,,,,invoice_versions,public ما اتغيّرش (بصمة قبل = بصمة بعد),19,19,SAME,PASS,md5=614b367b557e192a6cb62535f81b1bb2
+P-invoices,,,,,invoices,public ما اتغيّرش (بصمة قبل = بصمة بعد),409,409,SAME,PASS,md5=4e35bccb24450307557db1c5286bf4b2
+P-manual_product_suggestions,,,,,manual_product_suggestions,public ما اتغيّرش (بصمة قبل = بصمة بعد),1241,1241,SAME,PASS,md5=757bdf35f2106f49de834505192f8480
+P-nexus_files,,,,,nexus_files,public ما اتغيّرش (بصمة قبل = بصمة بعد),15,15,SAME,PASS,md5=68e7c3cfeaa030af0daf709fc2d4d856
+P-nexus_messages,,,,,nexus_messages,public ما اتغيّرش (بصمة قبل = بصمة بعد),235,235,SAME,PASS,md5=008025f69f1469c2455b45162cea75fb
+P-nexus_records,,,,,nexus_records,public ما اتغيّرش (بصمة قبل = بصمة بعد),18,18,SAME,PASS,md5=b34092baf3ab4716ec7635ac1d81d45a
+P-nexus_sessions,,,,,nexus_sessions,public ما اتغيّرش (بصمة قبل = بصمة بعد),40,40,SAME,PASS,md5=3e3c2a20f9774f16965ccf15b4235513
+P-notifications,,,,,notifications,public ما اتغيّرش (بصمة قبل = بصمة بعد),1716,1716,SAME,PASS,md5=5f51bdcf4adebd07e95841e41262942a
+P-partner_transactions,,,,,partner_transactions,public ما اتغيّرش (بصمة قبل = بصمة بعد),79,79,SAME,PASS,md5=ba81ab61ec42102e4bfe2d07ed587707
+P-partners,,,,,partners,public ما اتغيّرش (بصمة قبل = بصمة بعد),3,3,SAME,PASS,md5=d1dadb6e1e9f3565537a61c7a9913e54
+P-payment_proofs,,,,,payment_proofs,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-payments,,,,,payments,public ما اتغيّرش (بصمة قبل = بصمة بعد),571,571,SAME,PASS,md5=13cb3a9e3e3ca6072ebeb2f97dc46d1e
+P-products,,,,,products,public ما اتغيّرش (بصمة قبل = بصمة بعد),461,461,SAME,PASS,md5=ab9154f0d8465226a0bead0862e61e95
+P-refunds,,,,,refunds,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-report_runs,,,,,report_runs,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-sales_people,,,,,sales_people,public ما اتغيّرش (بصمة قبل = بصمة بعد),6,6,SAME,PASS,md5=fcc7fdd9a25263da6774f67840917e42
+P-sales_targets,,,,,sales_targets,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-scheduled_reports,,,,,scheduled_reports,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-supplier_importers,,,,,supplier_importers,public ما اتغيّرش (بصمة قبل = بصمة بعد),3,3,SAME,PASS,md5=5bdc926c6a966569586fd46df90464d9
+P-supplier_payments,,,,,supplier_payments,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-supplier_purchase_items,,,,,supplier_purchase_items,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-supplier_purchases,,,,,supplier_purchases,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-system_settings,,,,,system_settings,public ما اتغيّرش (بصمة قبل = بصمة بعد),0,0,SAME,PASS,md5=d41d8cd98f00b204e9800998ecf8427e
+P-treasury_additions,,,,,treasury_additions,public ما اتغيّرش (بصمة قبل = بصمة بعد),115,115,SAME,PASS,md5=605358794db4750a5e36ff851b45a0cc
+P-users,,,,,users,public ما اتغيّرش (بصمة قبل = بصمة بعد),9,9,SAME,PASS,md5=35250970e6c81f893dc0eba7bfba9ae2
+L-ISS-001,ISS-001,customers_blank_or_na_name,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,name_clean/name_normalized = NULL؛ الأصل محفوظ
+L-ISS-002,ISS-002,customers_phone_placeholder,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,phone_is_valid = false (قرار 1)
+L-ISS-003,ISS-003,customers_email_placeholder,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,email_clean = NULL
+L-ISS-004,ISS-004,customers_notes_placeholder,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,notes_clean = NULL
+L-ISS-006,ISS-006,customer_addresses_placeholder,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,address_clean = NULL
+L-ISS-011,ISS-011,invoice_items_zero_cost,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,cost_known = false + view invoice_items_profit (قرار 5)
+L-ISS-014,ISS-014,branches_placeholder_contact,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,phone_clean / address_clean = NULL
+L-ISS-018,ISS-018,arabic_extra_spaces,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean (قرار 6)
+L-ISS-019,ISS-019,arabic_extra_spaces,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean (قرار 6)
+L-ISS-020,ISS-020,arabic_extra_spaces,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean (قرار 6)
+L-ISS-021,ISS-021,arabic_extra_spaces,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean (قرار 6)
+L-ISS-022,ISS-022,arabic_extra_spaces,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean (قرار 6)
+L-ISS-023,ISS-023,arabic_indic_digits,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean: أرقام 0-9 (قرار 6)
+L-ISS-024,ISS-024,arabic_indic_digits,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean: أرقام 0-9 (قرار 6)
+L-ISS-025,ISS-025,arabic_indic_digits,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_clean: أرقام 0-9 (قرار 6)
+L-ISS-030,ISS-030,orthography_variant_groups,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_normalized (مفتاح مطابقة)؛ النص الأصلي والـ *_clean يفضلوا كما هم
+L-ISS-031,ISS-031,orthography_variant_groups,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_normalized (مفتاح مطابقة)؛ النص الأصلي والـ *_clean يفضلوا كما هم
+L-ISS-032,ISS-032,orthography_variant_groups,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_normalized (مفتاح مطابقة)؛ النص الأصلي والـ *_clean يفضلوا كما هم
+L-ISS-033,ISS-033,orthography_variant_groups,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_normalized (مفتاح مطابقة)؛ النص الأصلي والـ *_clean يفضلوا كما هم
+L-ISS-034,ISS-034,orthography_variant_groups,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,*_normalized (مفتاح مطابقة)؛ النص الأصلي والـ *_clean يفضلوا كما هم
+L-ISS-043,ISS-043,duplicate_customers_exact_name,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,ما اتدمجوش (قرار 1)؛ name_normalized للمطابقة فقط
+L-ISS-044,ISS-044,duplicate_customers_normalized_name,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,ما اتدمجوش (قرار 1)
+L-ISS-053,ISS-053,negative_values,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,القيمة -10 -> NULL في clean.products؛ الأصل في *_original
+L-ISS-054,ISS-054,negative_values,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,القيمة -10 -> NULL في clean.products؛ الأصل في *_original
+L-ISS-055,ISS-055,negative_values,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,flag_suspicious (المبلغ ما اتغيّرش)
+L-ISS-057,ISS-057,zero_values,Med,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,flag_suspicious
+L-ISS-058,ISS-058,sentinel_values,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,القيمة 999999.99 -> NULL في clean.products؛ الأصل في *_original
+L-ISS-059,ISS-059,sentinel_values,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,القيمة 999999.99 -> NULL في clean.products؛ الأصل في *_original
+L-ISS-060,ISS-060,sentinel_values,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,flag_outlier (المبلغ ما اتغيّرش)
+L-ISS-072,ISS-072,product_catalog_price_vs_sold_price,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,price_diverges_from_sales (قرار 4)
+L-ISS-079,ISS-079,cancelled_invoices_with_payments,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,replaced_by_invoice_id / replaces_invoice_id (قرار 2)
+L-ISS-080,ISS-080,cancelled_invoice_payments_repeated_on_replacement,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,is_duplicate_of_cancelled + payments_effective (قرار 2)
+L-ISS-091,ISS-091,treasury_additions_look_like_collections,High,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,flag_possible_double_count؛ الحكم للمرحلة 4 (قرار 3)
+L-ISS-094,ISS-094,treasury_opening_balance_zero,Low,APPLIED,,مشكلة APPLIED لازم ليها صف في audit.repair_log,1,1,SAME,PASS,flag_suspicious
+U-ISS-005,ISS-005,customers_test_names,Med,OPEN,customers,مشكلة متروكة: customers_test_names (name),8,8,SAME,OPEN,عملاء تجريبيين: استبعادهم قرار مفتوح (لم يكن في القرارات المعتمدة)
+U-ISS-007,ISS-007,products_missing_category,Med,OPEN,products,مشكلة متروكة: products_missing_category (category_id),461,461,SAME,OPEN,بناء تصنيفات من أسماء المنتجات: محتاج موافقتك على قايمة التصنيفات
+U-ISS-008,ISS-008,products_missing_image,Low,NO_ACTION,products,مشكلة متروكة: products_missing_image (image_url),461,461,SAME,NO_ACTION,مفيش مصدر للصور
+U-ISS-009,ISS-009,products_zero_price_and_cost,Med,OPEN,products,مشكلة متروكة: products_zero_price_and_cost (sale_price/cost_price),21,21,SAME,OPEN,أسعار صفر (21 منتج): مش ضمن القرارات؛ محتاج تسعير من صاحب المحل
+U-ISS-010,ISS-010,invoice_items_without_product_link,Med,OPEN,invoice_items,مشكلة متروكة: invoice_items_without_product_link (product_id),324,324,SAME,OPEN,ربط البنود اليدوية بمنتجات (324 بند): محتاج قرار؛ التكلفة معلّمة cost_known = false
+U-ISS-012,ISS-012,invoice_items_zero_price,Med,NO_ACTION,invoice_items,مشكلة متروكة: invoice_items_zero_price (unit_sale_price),3,3,SAME,NO_ACTION,3 بنود سعرها صفر (هدايا غالبًا): الفاتورة هي الحقيقة
+U-ISS-013,ISS-013,sales_people_missing_phone,Low,NO_ACTION,sales_people,مشكلة متروكة: sales_people_missing_phone (phone),6,6,SAME,NO_ACTION,مفيش مصدر للتليفون
+U-ISS-015,ISS-015,payments_expenses_treasury_blank_notes,Low,NO_ACTION,payments,مشكلة متروكة: payments_expenses_treasury_blank_notes (notes),554,554,SAME,NO_ACTION,ملاحظات اختيارية
+U-ISS-016,ISS-016,payments_expenses_treasury_blank_notes,Low,NO_ACTION,expenses,مشكلة متروكة: payments_expenses_treasury_blank_notes (notes),359,359,SAME,NO_ACTION,ملاحظات اختيارية
+U-ISS-017,ISS-017,payments_expenses_treasury_blank_notes,Low,NO_ACTION,treasury_additions,مشكلة متروكة: payments_expenses_treasury_blank_notes (notes),112,112,SAME,NO_ACTION,ملاحظات اختيارية
+U-ISS-026,ISS-026,mixed_arabic_latin,Low,NO_ACTION,invoice_items,مشكلة متروكة: mixed_arabic_latin (product_name),3,3,SAME,NO_ACTION,اختلاط طبيعي (أسماء تجارية)
+U-ISS-027,ISS-027,mixed_arabic_latin,Low,NO_ACTION,products,مشكلة متروكة: mixed_arabic_latin (name),2,2,SAME,NO_ACTION,اختلاط طبيعي (أسماء تجارية)
+U-ISS-028,ISS-028,latin_only_values,Med,OPEN,customers,مشكلة متروكة: latin_only_values (name),6,6,SAME,OPEN,أسماء إنجليزي: محتاج جدول مطابقة يدوي
+U-ISS-029,ISS-029,latin_only_values,Low,OPEN,sales_people,مشكلة متروكة: latin_only_values (name),4,4,SAME,OPEN,أسماء إنجليزي: محتاج جدول مطابقة يدوي
+U-ISS-035,ISS-035,common_word_spelling_split,Low,OPEN,products,مشكلة متروكة: common_word_spelling_split (name),1,1,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-036,ISS-036,common_word_spelling_split,Low,OPEN,products,مشكلة متروكة: common_word_spelling_split (name),1,1,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-037,ISS-037,common_word_spelling_split,Low,OPEN,products,مشكلة متروكة: common_word_spelling_split (name),5,5,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-038,ISS-038,common_word_spelling_split,Low,OPEN,products,مشكلة متروكة: common_word_spelling_split (name),24,24,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-039,ISS-039,common_word_spelling_split,Low,OPEN,invoice_items,مشكلة متروكة: common_word_spelling_split (product_name),11,11,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-040,ISS-040,common_word_spelling_split,Low,OPEN,invoice_items,مشكلة متروكة: common_word_spelling_split (product_name),11,11,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-041,ISS-041,common_word_spelling_split,Low,OPEN,invoice_items,مشكلة متروكة: common_word_spelling_split (product_name),17,17,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-042,ISS-042,common_word_spelling_split,Low,OPEN,invoice_items,مشكلة متروكة: common_word_spelling_split (product_name),123,123,SAME,OPEN,توحيد الإملاء (شنطه/شنطة، اكليرك/اكليريك...): قرار مفتوح
+U-ISS-045,ISS-045,duplicate_customers_phone_digits,Med,NO_ACTION,customers,مشكلة متروكة: duplicate_customers_phone_digits (phone),17,17,SAME,NO_ACTION,التليفونات وهمية ومعلّمة phone_is_valid = false
+U-ISS-046,ISS-046,duplicate_customers_cross_script,Med,OPEN,customers,مشكلة متروكة: duplicate_customers_cross_script (name),6,6,SAME,OPEN,جدول مطابقة إنجليزي/عربي: يدوي
+U-ISS-047,ISS-047,duplicate_products_exact_name,Med,OPEN,products,مشكلة متروكة: duplicate_products_exact_name (name),2,2,SAME,OPEN,منتجات مكررة: قرار الدمج مفتوح
+U-ISS-048,ISS-048,duplicate_products_normalized_name,Med,OPEN,products,مشكلة متروكة: duplicate_products_normalized_name (name),4,4,SAME,OPEN,منتجات مكررة بعد التوحيد: قرار الدمج مفتوح
+U-ISS-049,ISS-049,duplicate_invoice_item_rows,Low,NO_ACTION,invoice_items,مشكلة متروكة: duplicate_invoice_item_rows (invoice_id+product_name+quantity+unit_sale_price),6,6,SAME,NO_ACTION,ممكن بند مقصود؛ الفاتورة هي الحقيقة
+U-ISS-050,ISS-050,repeated_payments_same_invoice_amount,Low,NO_ACTION,payments,مشكلة متروكة: repeated_payments_same_invoice_amount (invoice_id+amount),18,18,SAME,NO_ACTION,أقساط (الفاصل بالأيام)
+U-ISS-051,ISS-051,near_identical_invoices_same_customer,Low,NO_ACTION,invoices,مشكلة متروكة: near_identical_invoices_same_customer (customer_id+total+created_at),6,6,SAME,NO_ACTION,فاتورة اتلغت واتعملت من جديد؛ الحالات الـ3 اللي عليها دفعات متوثقة
+U-ISS-052,ISS-052,duplicate_sales_people,Med,OPEN,sales_people,مشكلة متروكة: duplicate_sales_people (name),2,2,SAME,OPEN,أميره السبوع (id 5 و6): غالبًا نفس الشخص، محتاج تأكيد
+U-ISS-056,ISS-056,zero_values,Med,NO_ACTION,invoices,مشكلة متروكة: zero_values (total),1,1,SAME,NO_ACTION,الفاتورة 1 ملغاة وإجماليها صفر
+U-ISS-061,ISS-061,iqr_outliers,Low,NO_ACTION,expenses,مشكلة متروكة: iqr_outliers (amount),27,27,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-062,ISS-062,iqr_outliers,Low,NO_ACTION,invoice_items,مشكلة متروكة: iqr_outliers (line_total),108,108,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-063,ISS-063,iqr_outliers,Low,NO_ACTION,invoice_items,مشكلة متروكة: iqr_outliers (quantity),90,90,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-064,ISS-064,iqr_outliers,Low,NO_ACTION,invoice_items,مشكلة متروكة: iqr_outliers (unit_cost_price),119,119,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-065,ISS-065,iqr_outliers,Low,NO_ACTION,invoice_items,مشكلة متروكة: iqr_outliers (unit_sale_price),134,134,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-066,ISS-066,iqr_outliers,Low,NO_ACTION,invoices,مشكلة متروكة: iqr_outliers (total),20,20,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-067,ISS-067,iqr_outliers,Low,NO_ACTION,payments,مشكلة متروكة: iqr_outliers (amount),32,32,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-068,ISS-068,iqr_outliers,Low,NO_ACTION,products,مشكلة متروكة: iqr_outliers (cost_price),72,72,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-069,ISS-069,iqr_outliers,Low,NO_ACTION,products,مشكلة متروكة: iqr_outliers (sale_price),63,63,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-070,ISS-070,iqr_outliers,Low,NO_ACTION,treasury_additions,مشكلة متروكة: iqr_outliers (amount),10,10,SAME,NO_ACTION,مرشّحة مراجعة فقط (طلبيات جملة سليمة)
+U-ISS-071,ISS-071,fractional_quantities,Low,OPEN,invoice_items,مشكلة متروكة: fractional_quantities (quantity),2,2,SAME,OPEN,الكمية 1.001 في البند: محتاج تأكيد
+U-ISS-073,ISS-073,invoice_item_name_vs_catalog_name,Med,NO_ACTION,invoice_items,مشكلة متروكة: invoice_item_name_vs_catalog_name (product_name vs products.name),1,1,SAME,NO_ACTION,بند واحد (1144): سعره في الفاتورة هو الحقيقة
+U-ISS-074,ISS-074,invoice_item_price_vs_catalog_price,Low,NO_ACTION,invoice_items,مشكلة متروكة: invoice_item_price_vs_catalog_price (unit_sale_price vs products.sale_price),889,889,SAME,NO_ACTION,كل بنود الكتالوج مختلفة السعر: الكتالوج مش مرجع
+U-ISS-075,ISS-075,manual_flag_vs_product_link,Low,NO_ACTION,invoice_items,مشكلة متروكة: manual_flag_vs_product_link (manual_product vs product_id),876,876,SAME,NO_ACTION,سلوك النظام (بند يدوي اتربط بعدين)
+U-ISS-076,ISS-076,invoice_id_gaps,Low,NO_ACTION,invoices,مشكلة متروكة: invoice_id_gaps (id),11,11,SAME,NO_ACTION,فجوات في ids الفواتير: موثّقة فقط
+U-ISS-077,ISS-077,links_to_archived_or_inactive_records,Low,NO_ACTION,invoice_items,مشكلة متروكة: links_to_archived_or_inactive_records (product_id),1,1,SAME,NO_ACTION,طبيعي
+U-ISS-078,ISS-078,links_to_archived_or_inactive_records,Low,NO_ACTION,invoices,مشكلة متروكة: links_to_archived_or_inactive_records (customer_id),1,1,SAME,NO_ACTION,طبيعي
+U-ISS-081,ISS-081,invoice_status_vs_payment_status,Med,NO_ACTION,invoices,مشكلة متروكة: invoice_status_vs_payment_status (status vs payment_status),346,346,SAME,NO_ACTION,تحذير للتحليل: استخدم payment_status للسداد، ولا تعتمد على status = NEW
+U-ISS-082,ISS-082,constant_or_unused_invoice_columns,Low,NO_ACTION,invoices,مشكلة متروكة: constant_or_unused_invoice_columns (party_type),409,409,SAME,NO_ACTION,أعمدة بلا معلومة
+U-ISS-083,ISS-083,constant_or_unused_invoice_columns,Low,NO_ACTION,invoices,مشكلة متروكة: constant_or_unused_invoice_columns (shipping_status),409,409,SAME,NO_ACTION,أعمدة بلا معلومة
+U-ISS-084,ISS-084,constant_or_unused_invoice_columns,Low,NO_ACTION,invoices,مشكلة متروكة: constant_or_unused_invoice_columns (discount_type),409,409,SAME,NO_ACTION,أعمدة بلا معلومة
+U-ISS-085,ISS-085,constant_or_unused_invoice_columns,Low,NO_ACTION,invoices,مشكلة متروكة: constant_or_unused_invoice_columns (shipping_required),409,409,SAME,NO_ACTION,أعمدة بلا معلومة
+U-ISS-086,ISS-086,constant_or_unused_invoice_columns,Low,NO_ACTION,invoices,مشكلة متروكة: constant_or_unused_invoice_columns (is_supplier_importer),409,409,SAME,NO_ACTION,أعمدة بلا معلومة
+U-ISS-087,ISS-087,items_cost_greater_than_price,Med,OPEN,invoice_items,مشكلة متروكة: items_cost_greater_than_price (unit_cost_price),14,14,SAME,OPEN,14 بند تكلفة > سعر: قرار مفتوح (ممكن بيع بخسارة)
+U-ISS-088,ISS-088,products_cost_greater_than_price,Med,OPEN,products,مشكلة متروكة: products_cost_greater_than_price (cost_price),63,63,SAME,OPEN,63 منتج تكلفة > سعر: قرار مفتوح
+U-ISS-089,ISS-089,future_or_illogical_dates,Med,OPEN,customers,مشكلة متروكة: future_or_illogical_dates (updated_at),26,26,SAME,OPEN,customers.updated_at < created_at (26): مش ضمن القرارات
+U-ISS-090,ISS-090,refunds_recorded_as_expenses,Med,OPEN,expenses,مشكلة متروكة: refunds_recorded_as_expenses (reason),7,7,SAME,OPEN,إعادة تصنيف المرتجعات: قرار مفتوح (سؤال 6 في تقرير الفحص reports/profiling)
+U-ISS-092,ISS-092,invoices_linked_to_test_or_blank_customers,Med,OPEN,invoices,مشكلة متروكة: invoices_linked_to_test_or_blank_customers (customer_id),15,15,SAME,OPEN,استبعاد فواتير العملاء التجريبيين: قرار مفتوح
+U-ISS-093,ISS-093,pending_price_reviews,Med,NO_ACTION,invoice_items,مشكلة متروكة: pending_price_reviews (price_review_status),141,141,SAME,NO_ACTION,حالة pending متروكة كما هي

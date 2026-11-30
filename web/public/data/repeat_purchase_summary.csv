@@ -1,0 +1,3 @@
+﻿customer_scope,customers_in_table,customers_analyzed,customers_without_purchases,one_time_customers,repeat_customers,repeat_rate_pct,returned_other_day_customers,retention_rate_pct,at_risk_customers,at_risk_rate_pct,invoices,revenue,avg_invoices_per_customer,avg_revenue_per_customer,repeat_customers_revenue,repeat_revenue_pct,max_invoices_one_customer,frequency_outlier_customers,avg_invoices_per_customer_excl_outlier,data_first_date,data_last_date,data_window_days
+all,335,327,8,296,31,9.5,22,6.7,187,57.2,396,1045974.22,1.21,3198.70,121633.00,11.6,28,1,1.13,2026-10-09,2026-11-21,44
+excl_test,316,309,7,280,29,9.4,20,6.5,177,57.3,373,1000827.22,1.21,3238.92,115373.00,11.5,28,1,1.12,2026-10-09,2026-11-21,44

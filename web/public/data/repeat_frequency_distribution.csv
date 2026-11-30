@@ -1,0 +1,11 @@
+﻿customer_scope,orders_bucket,bucket_order,customers,customers_pct,revenue
+all,1,1,296,90.5,924341.22
+all,2,2,23,7.0,81420.00
+all,3,3,3,0.9,8645.00
+all,4,4,3,0.9,17275.00
+all,5+,5,2,0.6,14293.00
+excl_test,1,1,280,90.6,885454.22
+excl_test,2,2,23,7.4,81420.00
+excl_test,3,3,2,0.6,6400.00
+excl_test,4,4,2,0.6,13260.00
+excl_test,5+,5,2,0.6,14293.00

@@ -1,0 +1,54 @@
+﻿check_id,check_group,check_name,expected,actual,difference,status
+1,app3_customers,عدد العملاء المحلّلين = عملاء لهم فاتورة غير ملغاة (clean),327,327,0,PASS
+2,app3_customers,customer_id فريد (مفيش تكرار),327,327,0,PASS
+3,app3_customers,العملاء المحلّلين + بدون مشتريات = كل العملاء (335),335,335,0,PASS
+4,app3_customers,مجموع إيراد العملاء = مجموع total للفواتير غير الملغاة,1045974.22,1045974.22,0.00,PASS
+5,app3_customers,مجموع الفواتير في customer_rfm = 396,396,396,0,PASS
+6,app3_customers,العملاء التجريبيين/الفاضيين المعلّمين (19 في clean.customers),19,19,0,PASS
+7,app3_customers,"إيراد العملاء التجريبيين/الفاضيين = 45,147",45147.00,45147.00,0.00,PASS
+8,app3_customers,مجموع عملاء الشرائح (all) = العملاء المحلّلين,327,327,0,PASS
+9,app3_customers,مجموع عملاء الشرائح (excl_test) = المحلّلين من غير التجريبي,309,309,0,PASS
+10,app3_customers,مجموع إيراد الشرائح (all) = إيراد العملاء,1045974.22,1045974.22,0.00,PASS
+11,app3_customers,كل شريحة فيها عملاء فعلًا (عدد الشرائح الفاضية = 0),0,0,0,PASS
+12,app3_customers,مرة واحدة + متكررين = العملاء المحلّلين,327,327,0,PASS
+13,app3_customers,مجموع توزيع التكرار = العملاء المحلّلين,327,327,0,PASS
+14,app3_customers,مجموع مجموعات الـ retention = العملاء المحلّلين,327,327,0,PASS
+15,app3_customers,مجموع شبكة RFM = العملاء المحلّلين,327,327,0,PASS
+16,app3_customers,صفوف customer_next_actions = العملاء المحلّلين,327,327,0,PASS
+17,app3_customers,التحصيل حسب الشريحة ووسيلة الدفع (all) = التحصيل الفعلي للفواتير غير الملغاة,923747.50,923747.50,0.00,PASS
+18,app3_customers,العملاء ما اتدمجوش بالاسم: صفوف customer_rfm = ids فريدة (مش أسماء),327,327,0,PASS
+19,app4_treasury,"التحصيلات الفعلية (payments_effective) = 923,747.50",923747.50,923747.50,0.00,PASS
+20,app4_treasury,"التحصيلات في سيناريو A = 923,747.50",923747.50,923747.50,0.00,PASS
+21,app4_treasury,"الدفعات المكررة المستبعدة = 2,300 (3 دفعات)",2300.00,2300.00,0.00,PASS
+22,app4_treasury,payments - المكرر = payments_effective,923747.50,923747.50,0.00,PASS
+23,app4_treasury,التحصيل الفعلي = paid_amount للفواتير غير الملغاة,923747.50,923747.50,0.00,PASS
+24,app4_treasury,"مجموع إضافات الخزنة = 3,214,982.42",3214982.42,3214982.42,0.00,PASS
+25,app4_treasury,عدد صفوف flag_possible_double_count = 66,66,66,0,PASS
+26,app4_treasury,"صفوف flag_outlier = 3 ومجموعها 3,000,000",3000000.00,3000000.00,0.00,PASS
+27,app4_treasury,صفوف flag_suspicious = 11,11,11,0,PASS
+28,app4_treasury,صفوف المطابقة (detail) = 66,66,66,0,PASS
+29,app4_treasury,Matched + Probable + Unmatched = 66,66,66,0,PASS
+30,app4_treasury,مجموع مبالغ المطابقة = مبالغ الـ 66 صف في treasury_additions,3113995.59,3113995.59,0.00,PASS
+31,app4_treasury,كل دفعة مرشّحة اتاخدت لصف واحد بس (one-to-one),0,0,0,PASS
+32,app4_treasury,كل Unmatched له سبب (unmatched_reason),0,0,0,PASS
+33,app4_treasury,سيناريو A: الإضافات = كل الخزنة,3214982.42,3214982.42,0.00,PASS
+34,app4_treasury,سيناريو B: الإضافات = من غير outlier والسالب/الصفر (clean مباشرة),215982.42,215982.42,0.00,PASS
+35,app4_treasury,سيناريو C: الإضافات = من غير أي علامة (clean مباشرة),101486.83,101486.83,0.00,PASS
+36,app4_treasury,سيناريو A: الرصيد = تحصيلات + إضافات - مصروفات (clean مباشرة),3424079.92,3424079.92,0.00,PASS
+37,app4_treasury,"الحركة اليومية: مجموع التحصيلات = 923,747.50",923747.50,923747.50,0.00,PASS
+38,app4_treasury,"الحركة اليومية: مجموع الإضافات (A) = 3,214,982.42",3214982.42,3214982.42,0.00,PASS
+39,app4_treasury,الحركة اليومية: مجموع المصروفات = مجموع expenses,714650.00,714650.00,0.00,PASS
+40,app4_treasury,التراكمي النهائي A/B/C = رصيد السيناريو,4159744.17,4159744.17,0.00,PASS
+41,app4_treasury,جدول refunds فاضي (مفيش مرتجعات مخترعة),0,0,0,PASS
+42,app4_treasury,المرتجعات المحتملة = 7 صفوف,7,7,0,PASS
+43,app4_treasury,"المرتجعات المحتملة = 2,315",2315.00,2315.00,0.00,PASS
+44,app4_treasury,اشتباهات: outlier = 3,3,3,0,PASS
+45,app4_treasury,اشتباهات: صفر/سالب = 11,11,11,0,PASS
+46,app4_treasury,اشتباهات: دفعات مكررة على ملغاة = 3,3,3,0,PASS
+47,app4_treasury,اشتباهات: لا يوجد حكم نهائي (is_final_verdict = true),0,0,0,PASS
+48,app4_treasury,placebo: عدد Probable الحقيقي = الجدول detail,7,7,0,PASS
+49,no_touch,عدد الجداول في public+clean+audit (قبل = بعد),91,91,0,PASS
+50,no_touch,جداول اختلف عدد صفوفها (لازم 0),0,0,0,PASS
+51,no_touch,جداول اختلف محتواها md5 (لازم 0),0,0,0,PASS
+52,no_touch,إجمالي صفوف clean (قبل = بعد),9492,9492,0,PASS
+53,no_touch,public فيه الـ 42 جدول الأصلي بس (مفيش جدول اتضاف),42,42,0,PASS

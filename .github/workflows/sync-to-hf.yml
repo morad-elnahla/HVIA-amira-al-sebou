@@ -1,0 +1,56 @@
+name: Sync to Hugging Face Space
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_USERNAME: ${{ vars.HF_USERNAME }}
+      HF_SPACE: ${{ vars.HF_SPACE }}
+    steps:
+      - name: Check HF settings
+        id: cfg
+        run: |
+          if [ -z "$HF_TOKEN" ] || [ -z "$HF_USERNAME" ] || [ -z "$HF_SPACE" ]; then
+            echo "HF not configured yet - skipping."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.ready == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.cfg.outputs.ready == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Test and build (hash routing for static hosting)
+        if: steps.cfg.outputs.ready == 'true'
+        working-directory: web
+        env:
+          VITE_HASH_HISTORY: "1"
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+          npm run build
+
+      - name: Push build to the Space
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          printf '%s\n' '---' 'title: Amira Al Sebou' 'emoji: 🧸' 'colorFrom: pink' 'colorTo: blue' 'sdk: static' 'pinned: false' '---' 'Built automatically from https://github.com/${{ github.repository }}' > web/dist/README.md
+          cd web/dist
+          git init -q -b main
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -q -m "Deploy ${{ github.sha }}"
+          git push --force "https://${HF_USERNAME}:${HF_TOKEN}@huggingface.co/spaces/${HF_USERNAME}/${HF_SPACE}" main

@@ -1,0 +1,3 @@
+﻿customer_scope,sales_net,sales_gross,discounts,orders,avg_order_value,collections,outstanding,collection_rate_pct,cancelled_orders,cancelled_value,refunds_recorded_count,refunds_recorded_amount,test_customers_sales,test_customers_sales_share_pct,active_customers,active_reps,active_branches,first_invoice_date,last_invoice_date
+excl_test,1000827.22,1008853.22,8026.00,373,2683.18,887055.50,113771.72,88.63,12,42665.00,0,0,0.00,0.00,309,5,1,2026-10-09,2026-11-21
+all,1045974.22,1054175.22,8201.00,396,2641.35,923747.50,122226.72,88.31,13,42665.00,0,0,45147.00,4.32,327,5,1,2026-10-09,2026-11-21

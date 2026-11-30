@@ -1,0 +1,15 @@
+﻿series_name,weekday_iso,weekday_name_ar,sort_order,n_days,n_zero_days,avg_value,effect_value
+daily_sales,1,الاثنين,3,6,0,46130.67,23620.62
+daily_sales,2,الثلاثاء,4,6,3,9311.58,-12454.66
+daily_sales,3,الأربعاء,5,6,0,36779.00,14572.09
+daily_sales,4,الخميس,6,6,0,10301.67,-12283.99
+daily_sales,5,الجمعة,7,7,0,27097.86,-326.22
+daily_sales,6,السبت,1,7,0,25396.43,3368.32
+daily_sales,7,الأحد,2,6,4,10562.79,-16496.16
+daily_orders,1,الاثنين,3,6,0,13.83,4.99
+daily_orders,2,الثلاثاء,4,6,3,5.00,-3.72
+daily_orders,3,الأربعاء,5,6,0,14.67,5.87
+daily_orders,4,الخميس,6,6,0,8.17,-1.30
+daily_orders,5,الجمعة,7,7,0,8.86,-0.04
+daily_orders,6,السبت,1,7,0,9.29,0.76
+daily_orders,7,الأحد,2,6,4,3.17,-6.56
